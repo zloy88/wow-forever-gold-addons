@@ -1294,10 +1294,11 @@
     },
     {
       "slug": "tradeskill-master",
-      "name": "TradeSkillMaster",
+      "name": "TradeSkillMaster (TSM)",
       "jobs": [
         "sell",
-        "craft"
+        "craft",
+        "track"
       ],
       "text": "Groups and rules for buying, posting and crafting in bulk. Powerful, but takes time to set up.",
       "standalone": false,
