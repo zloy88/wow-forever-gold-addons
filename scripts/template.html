@@ -147,7 +147,7 @@ footer h2{margin-bottom:.375rem;font-size:1.125rem}
 </div>
 <footer><div class="wrap">
 <div><h2>Is an addon missing?</h2><p><a href="{{ISSUE}}" data-goatcounter-click="suggest">Suggest an addon on GitHub</a>. You need a free GitHub account. Developers are welcome to suggest their own.</p></div>
-<div><h2>About the data</h2><p>Downloads and release dates were checked on {{CHECKED}}. Descriptions and features are based on what each author says, not on testing, unless an entry says otherwise. Addons older than Forever come last when sorted by downloads.</p></div>
+<div><h2>About the data</h2><p>Downloads and release dates were checked on {{CHECKED}}. Descriptions and features are based on what each author says, not on testing, unless an entry says otherwise. Some addons also work in other WoW versions, and their downloads include those versions.</p></div>
 <div><h2>About this page</h2><p>I trade in WoW: Forever myself and use my own private auction tool, which is not on this list. Nobody pays to be listed. Not affiliated with Blizzard Entertainment or CurseForge.</p><p>Visits and link clicks are counted with <a href="https://www.goatcounter.com" rel="noopener">GoatCounter</a>, without cookies.</p></div>
 </div></footer>
 <script>
@@ -172,7 +172,7 @@ function draw(){
   rows.sort(function(a,b){
     if(sort.value==='az')return name(a).localeCompare(name(b));
     if(sort.value==='up')return b.dataset.up.localeCompare(a.dataset.up)||b.dataset.dl-a.dataset.dl;
-    return a.dataset.old-b.dataset.old||b.dataset.dl-a.dataset.dl;
+    return b.dataset.dl-a.dataset.dl;
   }).forEach(function(r){
     if((!job||r.dataset.jobs.split(' ').indexOf(job)>-1)&&only.every(function(o){return !o.checked||r.dataset[o.dataset.only]==='1'})&&words.every(function(w){return r.words.indexOf(w)>-1}))hits.push(r);
     r.hidden=true;r.classList.remove('first');list.appendChild(r);

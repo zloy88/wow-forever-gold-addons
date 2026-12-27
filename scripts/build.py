@@ -10,7 +10,7 @@ JOBS = dict(flip="Flipping", craft="Crafting", farm="Gold per hour", price="Item
 checked = datetime.date.fromisoformat(D["checked"])
 week_ago = (checked - datetime.timedelta(days=7)).isoformat()
 day = lambda d: f"{d.day} {d:%b %Y}"
-addons = sorted(D["addons"], key=lambda a: (a.get("before_forever", False), -(a["downloads"] or 0)))
+addons = sorted(D["addons"], key=lambda a: -(a["downloads"] or 0))
 CHEVRON = ('<svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" '
            'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg>')
 
@@ -49,7 +49,7 @@ def row(a):
     feature_list = f'<h4>Features</h4><ul class="features">{"".join(f"<li>{e(f)}</li>" for f in features)}</ul>' if features else ""
     label = f'Show {len(features)} features' if features else "Show details"
     hide = "Hide features" if features else "Hide details"
-    return f'''<li class="addon" id="addon-{e(slug)}" data-jobs="{" ".join(a["jobs"])}" data-dl="{a["downloads"] or 0}" data-old="{int(a.get("before_forever", False))}" data-up="{a["updated"] or ""}" data-alone="{int(a["standalone"])}" data-fresh="{int((a["updated"] or "") >= week_ago)}" data-open="{int(bool(a.get("source")))}">
+    return f'''<li class="addon" id="addon-{e(slug)}" data-jobs="{" ".join(a["jobs"])}" data-dl="{a["downloads"] or 0}" data-up="{a["updated"] or ""}" data-alone="{int(a["standalone"])}" data-fresh="{int((a["updated"] or "") >= week_ago)}" data-open="{int(bool(a.get("source")))}">
 <div class="row"><div><h3>{e(a["name"])}</h3><p class="text">{e(a["text"])}</p></div>
 <div class="num"><span class="small">Downloads</span><span class="dl">{downloads(a)}</span></div>
 <div><span class="small">Last release</span><span class="up">{updated}</span></div>
