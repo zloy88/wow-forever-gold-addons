@@ -1367,6 +1367,34 @@
         "Optional auto-sell and auto-repair"
       ],
       "features_partial": false
+    },
+    {
+      "slug": "ahprice",
+      "name": "ahprice",
+      "jobs": [
+        "price",
+        "flip",
+        "sell"
+      ],
+      "text": "Shows prices shared by other players in your tooltips. The desktop app keeps them up to date.",
+      "standalone": false,
+      "needs": "the ahprice desktop app for shared prices",
+      "downloads": 30622,
+      "downloads_approx": false,
+      "updated": "2026-12-19",
+      "all_versions": false,
+      "before_forever": false,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Current price that ignores fake listings",
+        "Price history graph for each item",
+        "Finds listings below the usual price",
+        "Suggests selling, vendoring or crafting an item",
+        "Disenchant value after the auction cut",
+        "One-click posting ranked by profit"
+      ],
+      "features_partial": false
     }
   ],
   "websites": [
@@ -1414,6 +1442,11 @@
       "name": "Out of Games",
       "url": "https://outof.games/realms/forever/auctions/",
       "text": "Prices, price movers and an overview of each market."
+    },
+    {
+      "name": "ahprice",
+      "url": "https://www.ahprice.com/",
+      "text": "Prices from player scans, crafting profit and disenchant values."
     }
   ]
 }
