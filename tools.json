@@ -2104,7 +2104,7 @@
       ],
       "text": "Plans the cheapest recipes from your skill to the one you want.",
       "standalone": false,
-      "needs": "CraftProfit",
+      "needs": "CraftProfit Forever",
       "downloads": 4948,
       "downloads_approx": false,
       "updated": "2026-12-09",
