@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{URL}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2322408f'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#1b2130;--soft:#566073;--blue:#22408f;--ground:#f4f5f7;--line:#dde1e8;--edge:#8b94a5}
+*{box-sizing:border-box}
+[hidden],html:not(.has-js) .js{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:75rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0}
+ul{padding:0}
+a{color:var(--blue);text-underline-offset:.18em}
+a:hover{color:#101f4d}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+header,footer{background:#fff}
+header{border-bottom:1px solid var(--line)}
+header .wrap{padding-top:2rem;padding-bottom:2rem}
+h1{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.15;letter-spacing:-.02em}
+header p{margin-top:.5rem;max-width:45rem;font-size:1.125rem;color:var(--soft);text-wrap:balance}
+h2{font-size:1.625rem;line-height:1.2}
+.layout{display:grid;grid-template-columns:14.5rem minmax(0,1fr);gap:3rem;padding-top:2rem;padding-bottom:4rem}
+html:not(.has-js) .layout{grid-template-columns:minmax(0,1fr)}
+nav{display:flex;flex-direction:column;gap:1.75rem}
+nav h2{font-size:1rem;margin-bottom:.5rem}
+.jobs{display:grid;gap:2px}
+.jobs button{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 .75rem;border:0;border-radius:.5rem;background:none;font-weight:600;text-align:left;cursor:pointer}
+.jobs button:hover{background:#e4e8f1}
+.jobs i{font-style:normal;font-weight:400}
+.jobs [aria-pressed=true],.jobs [aria-pressed=true]:hover{background:var(--blue);color:#fff}
+.checks{display:grid}
+label{display:flex;align-items:center;gap:.625rem;cursor:pointer}
+.checks label{min-height:2.75rem}
+input[type=checkbox]{flex:none;width:1.25rem;height:1.25rem;margin:0;accent-color:var(--blue)}
+input:disabled,input:disabled+span{opacity:.45;cursor:default}
+.tools{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.75rem}
+.tools input,.tools select{width:100%;height:3rem;padding:0 1rem;background:#fff;border:1px solid var(--edge);border-radius:.5rem}
+.tools input{flex:1 1 16rem;min-width:0}
+.tools input::placeholder{color:var(--soft);opacity:1}
+.sort{flex:0 1 14.5rem;position:relative}
+.sort select{padding-right:2.75rem;appearance:none;-webkit-appearance:none;cursor:pointer}
+.sort svg{position:absolute;right:1.125rem;top:1.25rem;pointer-events:none}
+.title{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .75rem;margin-bottom:.75rem}
+.title span,.note,dt,.small,.head{color:var(--soft)}
+.box{background:#fff;border:1px solid var(--line);border-radius:.75rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 5.75rem 6.5rem 5.25rem;column-gap:1.5rem;align-items:start}
+html:not(.has-js) .row{grid-template-columns:minmax(0,1fr) 5.75rem 6.5rem}
+.head{padding:.75rem 1.5rem;border-bottom:1px solid var(--line);font-size:.9375rem}
+.list,.sites{list-style:none}
+.addon{padding:1.125rem 1.5rem .625rem;border-top:1px solid var(--line)}
+.addon.first{border-top:0}
+.num{text-align:right}
+.dl,.up{font-variant-numeric:tabular-nums}
+.small{display:none;font-size:.875rem}
+.add{gap:.5rem}
+h3{font-size:1.125rem;line-height:1.35}
+h3 button{padding:0;border:0;background:none;color:var(--blue);font-weight:inherit;text-align:left;cursor:pointer}
+.text{margin-top:.25rem;max-width:35rem}
+summary{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;color:var(--blue);font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+[open]>summary svg{transform:rotate(180deg)}
+.hide,[open] .show{display:none}
+[open] .hide{display:inline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.panel{margin:.25rem 0 .75rem;padding:1.125rem 1.25rem;border-radius:.5rem;background:var(--ground)}
+h4{margin-bottom:.5rem;font-size:1rem}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17.5rem,100%),1fr));gap:.375rem 2rem;padding-left:1.25rem;list-style:disc}
+.panel dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12.5rem,100%),1fr));gap:.875rem 2rem}
+.features+dl{margin-top:1.125rem;padding-top:1rem;border-top:1px solid #d3d8e1}
+.panel p{margin-top:.875rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+.links a:first-child,.sites a{font-weight:600}
+.btn{min-height:2.75rem;padding:0 1.25rem;border:1px solid var(--edge);border-radius:.5rem;background:#fff;font-weight:600;cursor:pointer}
+.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.bar{position:sticky;bottom:.75rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.625rem 1.25rem;margin-top:1.25rem;padding:.75rem .75rem .75rem 1.25rem;border-radius:.75rem;background:var(--ink);color:#fff}
+.bar span{flex:1 1 12rem}
+.bar .btn{color:var(--ink);border:0}
+.between{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:1rem}
+.scroll{overflow-x:auto}
+table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0}
+th,td{padding:.875rem 1.25rem;text-align:left;vertical-align:top;font-weight:400}
+th{color:var(--soft)}
+thead th:first-child{width:10rem}
+thead th+th{color:var(--ink);font-size:1.125rem;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+tbody th,tbody td{border-top:1px solid var(--line)}
+td .features{display:flex;flex-direction:column;padding-left:1rem}
+.remove{display:block;min-height:2.75rem;padding:0;border:0;background:none;color:var(--soft);text-decoration:underline;cursor:pointer}
+section.prices{margin-top:4rem}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:1.5rem 2rem;margin-top:1.25rem}
+.sites p{color:var(--soft)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18.75rem,100%),1fr));gap:1.5rem 3rem;padding-top:2.25rem;padding-bottom:2.25rem}
+footer h2{margin-bottom:.375rem;font-size:1.125rem}
+@media(max-width:56.25rem){.layout{grid-template-columns:minmax(0,1fr);gap:1.75rem}.jobs{grid-template-columns:repeat(auto-fill,minmax(9.875rem,1fr))}.checks{grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}}
+@media(max-width:40rem){.head{display:none}.row,html:not(.has-js) .row{grid-template-columns:auto auto minmax(0,1fr);row-gap:.75rem}.row>:first-child{grid-column:1/-1}.num{text-align:left}.small{display:block}.add{justify-self:end}.sort{flex-basis:100%}th,td{padding:.75rem .5rem;font-size:.9375rem}thead th:first-child{width:5.25rem}thead th+th{font-size:.9375rem}}
+</style>
+<script>document.documentElement.className='has-js'</script>
+</head>
+<body>
+<header><div class="wrap">
+<h1>WoW:&nbsp;Forever gold addons</h1>
+<p>Find an addon for flipping, crafting or farming, and compare up to three side by side.</p>
+</div></header>
+<div class="wrap layout">
+<nav class="js" aria-label="Filter addons">
+<div><h2>What do you want to do?</h2><div class="jobs">{{JOBS}}</div></div>
+<div><h2>Show only</h2><div class="checks">
+<label><input type="checkbox" data-only="alone"><span>Works on its own</span></label>
+<label><input type="checkbox" data-only="fresh"><span>Updated this week</span></label>
+<label><input type="checkbox" data-only="open"><span>Has source code</span></label>
+</div></div>
+</nav>
+<main>
+<div id="listview">
+<div class="tools js">
+<input type="search" id="q" aria-label="Search addons" placeholder="Search by name or feature" autocomplete="off">
+<div class="sort"><select id="sort" aria-label="Sort addons"><option value="dl">Most downloads</option><option value="up">Latest release</option><option value="az">Name A to Z</option></select>
+<svg aria-hidden="true" width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg></div>
+</div>
+<div class="title"><h2 id="heading">All addons</h2><span id="status" role="status">{{COUNT}} addons</span></div>
+<div class="box" id="box">
+<div class="row head" aria-hidden="true"><div>Addon</div><div class="num">Downloads</div><div>Last release</div><div class="js">Compare</div></div>
+<ul class="list" id="list">
+{{ROWS}}
+</ul></div>
+<div class="actions js"><button type="button" class="btn main" id="more" hidden></button><button type="button" class="btn" id="clear" hidden>Clear filters</button></div>
+<div class="bar js" id="bar" hidden><span id="bartext" role="status"></span><button type="button" class="btn" id="compare">Compare now</button></div>
+</div>
+<div id="compareview" hidden>
+<div class="between"><h2 id="comparetitle" tabindex="-1">Compare addons</h2><button type="button" class="btn" id="back">Back to the list</button></div>
+<div class="box scroll"><table id="table"></table></div>
+</div>
+<section class="prices"><h2>Price websites</h2><ul class="sites">{{SITES}}</ul></section>
+</main>
+</div>
+<footer><div class="wrap">
+<div><h2>Is an addon missing?</h2><p><a href="{{ISSUE}}" data-goatcounter-click="suggest">Suggest an addon on GitHub</a>. You need a free GitHub account. Developers are welcome to suggest their own.</p></div>
+<div><h2>About the data</h2><p>Downloads and release dates were checked on {{CHECKED}}. Descriptions and features are based on what each author says, not on testing, unless an entry says otherwise. Addons older than Forever come last when sorted by downloads.</p></div>
+<div><h2>About this page</h2><p>I trade in WoW: Forever myself and use my own private auction tool, which is not on this list. Nobody pays to be listed. Not affiliated with Blizzard Entertainment or CurseForge.</p></div>
+</div></footer>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)},all=function(q,el){return [].slice.call((el||document).querySelectorAll(q))};
+var list=$('list'),rows=all('.addon'),btns=all('[data-job]'),only=all('[data-only]'),q=$('q'),sort=$('sort');
+var LIMIT=12,MAX=3,job='',showAll=false,picked=[];
+function name(r){return r.querySelector('h3').textContent}
+function part(r,c){var el=r.querySelector(c);return el?el.textContent:''}
+rows.forEach(function(r){
+  r.words=(['h3','.text','.features','.uses','.needs'].map(function(c){return part(r,c)}).join(' ')).toLowerCase();
+  var h=r.querySelector('h3'),b=document.createElement('button'),d=r.querySelector('details');
+  b.type='button';b.textContent=h.textContent;b.setAttribute('aria-expanded','false');h.textContent='';h.appendChild(b);
+  b.onclick=function(){d.open=!d.open};
+  d.addEventListener('toggle',function(){b.setAttribute('aria-expanded',d.open);
+    if(d.open)rows.forEach(function(o){if(o!==r)o.querySelector('details').open=false})});
+  r.box=r.querySelector('.add input');r.box.checked=false;
+  r.box.onchange=function(){toggle(r)};
+});
+function draw(){
+  var words=q.value.toLowerCase().trim().split(/\s+/).filter(Boolean),hits=[];
+  rows.sort(function(a,b){
+    if(sort.value==='az')return name(a).localeCompare(name(b));
+    if(sort.value==='up')return b.dataset.up.localeCompare(a.dataset.up)||b.dataset.dl-a.dataset.dl;
+    return a.dataset.old-b.dataset.old||b.dataset.dl-a.dataset.dl;
+  }).forEach(function(r){
+    if((!job||r.dataset.jobs.split(' ').indexOf(job)>-1)&&only.every(function(o){return !o.checked||r.dataset[o.dataset.only]==='1'})&&words.every(function(w){return r.words.indexOf(w)>-1}))hits.push(r);
+    r.hidden=true;r.classList.remove('first');list.appendChild(r);
+  });
+  hits.forEach(function(r,i){r.hidden=!showAll&&i>=LIMIT;if(!i)r.classList.add('first')});
+  btns.forEach(function(b){var on=b.dataset.job===job;b.setAttribute('aria-pressed',on);if(on)$('heading').textContent=b.querySelector('span').textContent});
+  $('status').textContent=hits.length?hits.length+(hits.length===1?' addon':' addons'):'No addon matches these filters';
+  $('box').hidden=!hits.length;
+  $('more').hidden=showAll||hits.length<=LIMIT;$('more').textContent='Show all '+hits.length+' addons';
+  $('clear').hidden=!(job||q.value||only.some(function(o){return o.checked}));
+}
+function filter(){showAll=false;view(false);draw()}
+function pick(j){job=j;history.replaceState(null,'',j?'#'+j:location.pathname+location.search);filter()}
+function fromHash(){var h=location.hash.slice(1);job=btns.some(function(b){return b.dataset.job===h})?h:'';filter()}
+function toggle(r){
+  var i=picked.indexOf(r);if(i>-1)picked.splice(i,1);else if(picked.length<MAX)picked.push(r);
+  rows.forEach(function(o){var on=picked.indexOf(o)>-1;o.box.checked=on;o.box.disabled=!on&&picked.length>=MAX;o.box.nextElementSibling.textContent=on?'Added':'Add'});
+  $('bar').hidden=!picked.length;$('compare').hidden=picked.length<2;
+  $('bartext').textContent=picked.length===1?name(picked[0])+' added. Pick one or two more to compare.':picked.map(name).join(', ');
+}
+function el(tag,text,scope){var x=document.createElement(tag);if(text)x.textContent=text;if(scope)x.scope=scope;return x}
+function table(){
+  var t=$('table'),tr=el('tr');t.textContent='';var head=t.createTHead();
+  t.style.minWidth=4.875+picked.length*7.5+'rem';
+  tr.appendChild(el('th','Addon','col'));picked.forEach(function(r){tr.appendChild(el('th',name(r),'col'))});head.appendChild(tr);
+  var body=t.createTBody();
+  function line(label,fill){var row=el('tr');row.appendChild(el('th',label,'row'));picked.forEach(function(r){var td=el('td');fill(td,r);row.appendChild(td)});body.appendChild(row)}
+  function text(c){return function(td,r){td.textContent=part(r,c)}}
+  line('What it does',text('.text'));
+  line('Features',function(td,r){var f=r.querySelector('.features');if(f)td.appendChild(f.cloneNode(true))});
+  line('Good for',text('.uses'));line('Other addons',text('.needs'));line('Downloads',text('.dl'));line('Last release',text('.up'));
+  line('Download',function(td,r){
+    var a=r.querySelector('.links a').cloneNode(true),b=el('button','Remove');a.textContent='CurseForge';
+    b.type='button';b.className='remove';b.setAttribute('aria-label','Remove '+name(r));
+    b.onclick=function(){toggle(r);if(picked.length>1){table();$('comparetitle').focus()}else{view(false);q.focus({preventScroll:true})}};
+    td.appendChild(a);td.appendChild(b)});
+}
+function view(compare){$('compareview').hidden=!compare;$('listview').hidden=compare}
+btns.forEach(function(b){b.onclick=function(){pick(b.dataset.job)}});
+q.oninput=filter;sort.onchange=draw;only.forEach(function(o){o.onchange=filter});
+$('more').onclick=function(){showAll=true;draw();var r=rows.filter(function(r){return !r.hidden})[LIMIT];if(r)r.querySelector('h3 button').focus({preventScroll:true})};
+$('clear').onclick=function(){q.value='';only.forEach(function(o){o.checked=false});pick('');q.focus({preventScroll:true})};
+$('compare').onclick=function(){table();view(true);$('comparetitle').focus({preventScroll:true});$('compareview').scrollIntoView()};
+$('back').onclick=function(){view(false);$('compare').focus()};
+addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+{{COUNTER}}
+</body>
+</html>

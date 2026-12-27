@@ -1,0 +1,1419 @@
+{
+  "checked": "2026-12-27",
+  "repo": "zloy88/wow-forever-gold-addons",
+  "goatcounter": "",
+  "addons": [
+    {
+      "slug": "goldscout",
+      "name": "GoldScout",
+      "jobs": [
+        "farm",
+        "craft"
+      ],
+      "text": "Ranks what your current character could farm or craft right now, by level, class and professions. An optional companion app adds hourly prices.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 864772,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/Alkhara/GoldScout-WoW",
+      "before_forever": false,
+      "features": [
+        "Farms ranked by estimated gold per hour",
+        "Drop rates and loot value for each mob",
+        "Recipes ranked by profit per craft",
+        "Its own one-click auction house scan",
+        "Marks bag items worth auctioning",
+        "Hourly prices with the optional companion app"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "waylaidcost",
+      "name": "WaylaidCost",
+      "jobs": [
+        "writs"
+      ],
+      "text": "Compares Waylaid Crates and Craftsman's Writs by cost and reward, so you can see the cheapest way to fill each one.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 319955,
+      "downloads_approx": false,
+      "updated": "2026-12-09",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Highlights the best value crate or writ",
+        "Cost per Favor or reputation point",
+        "Quick scan for estimates, full scan for details",
+        "Shows missing materials in tooltips",
+        "Estimates the gold needed for a Favor or reputation goal",
+        "Searches all needed goods with Auctionator"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "forevergold",
+      "name": "ForeverGold",
+      "jobs": [
+        "track",
+        "farm"
+      ],
+      "text": "Records every gold change with its source, zone and character. Also shows gold per hour and the profit on your own auctions.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 266636,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Income and spending by source, zone, character and day",
+        "Gold per hour for farm and dungeon runs",
+        "Profit per item after auction fees",
+        "Gold goal with progress and time estimate",
+        "Dungeon reset counter",
+        "Shows which enemies pay best"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "mastercrafter-forever",
+      "name": "MasterCrafter Forever",
+      "jobs": [
+        "craft",
+        "writs",
+        "track"
+      ],
+      "text": "Profession leveling guides and a recipe book with crafting profit, plus writs, crates and gold accounting.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 223799,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Leveling guides for ten professions",
+        "Cost and missing materials for each step",
+        "Recipe book with skill-up chances",
+        "Profit for each craft",
+        "Gold earned and spent per profession",
+        "Shopping list and overview of your alts"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "yield",
+      "name": "Yield",
+      "jobs": [
+        "farm"
+      ],
+      "text": "Tracks gold, items, kills and gathers per hour, drop rates and which spots pay best. The clock pauses when you go AFK.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 136727,
+      "downloads_approx": false,
+      "updated": "2026-12-18",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Gold, items, kills and gathers per hour",
+        "Drop rates for each mob",
+        "Best farming spots by zone",
+        "Pauses when you go AFK",
+        "Compares past sessions and exports to CSV",
+        "Goals for gold or item counts"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "forever-profiteer",
+      "name": "Forever Profiteer",
+      "jobs": [
+        "flip",
+        "craft",
+        "farm"
+      ],
+      "text": "Finds flips between your faction's auction house and Blackwater, and covers sniping, crafting and disenchanting. An optional desktop app adds hourly prices.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 103903,
+      "downloads_approx": false,
+      "updated": "2026-12-22",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Flips within and between auction houses",
+        "Trust score that warns about bait listings",
+        "Sniper for underpriced and vendor-profit items",
+        "Disenchant deals with chances and risk",
+        "Gear planner and upgrade finder",
+        "Farm tracker with a gold goal",
+        "Hourly prices with the optional desktop app"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "ahledger",
+      "name": "AHledger",
+      "jobs": [
+        "price",
+        "craft"
+      ],
+      "text": "Shows price, 7-day change and how fast an item sells in its tooltip, fed by scans that players share.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 97627,
+      "downloads_approx": false,
+      "updated": "2026-12-21",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/DeepCapt/ahledger-sync",
+      "before_forever": false,
+      "features": [
+        "Median price and 7-day change in tooltips",
+        "Shows how fast an item sells",
+        "Suggests a price and warns about undercuts",
+        "Watchlist with price alerts",
+        "Recipes ranked by margin and daily profit",
+        "Shopping lists and a sales ledger"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auctionator-price-history-trends",
+      "name": "Auctionator: Price History & Trends",
+      "jobs": [
+        "price"
+      ],
+      "text": "Adds price history, trend and volume to item tooltips.",
+      "standalone": false,
+      "needs": "Auctionator",
+      "downloads": 88385,
+      "downloads_approx": false,
+      "updated": "2026-12-23",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "before_forever": true,
+      "features": [
+        "Shows whether a price is rising, falling or stable",
+        "Small price chart in the tooltip",
+        "Number of items listed per scan day",
+        "Warns about items with low supply",
+        "Adjustable trend period"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auctionator-vendor-sniper-crafting",
+      "name": "Auctionator: Profiteer",
+      "jobs": [
+        "flip",
+        "craft",
+        "writs"
+      ],
+      "text": "Finds vendor and disenchant deals, watches for cheap materials and shows crafting profit, all in one extra auction house tab.",
+      "standalone": false,
+      "needs": "Auctionator",
+      "downloads": 82967,
+      "downloads_approx": false,
+      "updated": "2026-12-25",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "reddit": "https://www.reddit.com/r/wowaddons/comments/1yjcats/",
+      "before_forever": false,
+      "features": [
+        "Items below vendor price, with one-click buying",
+        "Disenchant deals with the risk of a loss",
+        "Finds crafting materials below your price limit",
+        "Leveling gear you can sell back at little loss",
+        "Shows which crafts make money",
+        "Tabs for Merchant's Favor, writs and Darkmoon"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "per-hour",
+      "name": "Per Hour",
+      "jobs": [
+        "farm"
+      ],
+      "text": "Tracks XP, honor, reputation and gold per hour, and saves sessions so you can compare them.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 75652,
+      "downloads_approx": false,
+      "updated": "2026-12-06",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "before_forever": true,
+      "features": [
+        "XP, honor, reputation and gold per hour",
+        "Time to next level or reputation standing",
+        "Income and expenses for each session",
+        "Saves and compares sessions across characters",
+        "Three layouts with adjustable metrics"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auxforever",
+      "name": "auxForever",
+      "jobs": [
+        "sell",
+        "price"
+      ],
+      "text": "A rebuild of the classic aux addon: fast searches with filters, price history and one-click posting.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 70960,
+      "downloads_approx": false,
+      "updated": "2026-12-10",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/TylerHampton/aux-forever",
+      "before_forever": false,
+      "features": [
+        "Search filters and saved searches",
+        "Sniper for good deals",
+        "Price history from your own scans",
+        "Posting tools",
+        "Material costs in the profession window",
+        "Hourly prices with an optional companion app"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "goldcap-gg",
+      "name": "GoldCap.gg",
+      "jobs": [
+        "flip",
+        "price",
+        "track"
+      ],
+      "text": "Flags auctions below vendor price and tracks what you sold. Its page says it needs the companion app to work fully.",
+      "standalone": false,
+      "needs": "GoldCap companion app for all features",
+      "downloads": 54800,
+      "downloads_approx": true,
+      "updated": null,
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Finds deals and checks the live price before you buy",
+        "Suggests what to post and at what price",
+        "Tracks sales after the auction house cut",
+        "Price tooltips in 11 languages",
+        "Companion app adds prices from other players"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "goldwright",
+      "name": "Goldwright",
+      "jobs": [
+        "price",
+        "sell"
+      ],
+      "text": "Shows the normal price and daily sales in tooltips, and suggests a fast, typical or patient price when you post.",
+      "standalone": false,
+      "needs": "Goldwright Data for your region",
+      "downloads": 50769,
+      "downloads_approx": false,
+      "updated": "2026-12-15",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/goldwrightapp/goldwright-addon",
+      "before_forever": false,
+      "features": [
+        "Current and normal price in tooltips",
+        "Shows how many sell each day",
+        "Suggests a fast, typical or patient price",
+        "Cancels undercut auctions",
+        "Shopping lists you can share",
+        "Daily price data for your region"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "foreverflip",
+      "name": "ForeverFlip",
+      "jobs": [
+        "flip"
+      ],
+      "text": "Shows profit after fees, estimated sales per day and the chance to sell, then checks the live price before you buy.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 45399,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/ErorNya/ForeverFlip",
+      "before_forever": false,
+      "features": [
+        "Profit after fees, before you buy",
+        "Estimated sales per day",
+        "Checks each deal against the live price",
+        "Sniper, vendor deals and disenchanting",
+        "Crafting and shopping list",
+        "Records what you paid and earned"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "craftonomics",
+      "name": "Craftonomics",
+      "jobs": [
+        "craft"
+      ],
+      "text": "Shows profit or loss for every craft next to your profession window, including break-even price and sale rate.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 41542,
+      "downloads_approx": false,
+      "updated": "2026-12-22",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/Archydude/Craftonomics",
+      "before_forever": false,
+      "features": [
+        "Profit and break-even price for each craft",
+        "Skill-up cost for each recipe",
+        "Craft queue and shopping list",
+        "Sniper and undercut check",
+        "Crafting and sales log",
+        "Search saved prices away from the auction house"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auction-flip",
+      "name": "Auction Flip",
+      "jobs": [
+        "flip",
+        "craft",
+        "track"
+      ],
+      "text": "Lists snipes, vendor flips, disenchants and profitable crafts in its own auction house tab, and tracks your profit.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 37808,
+      "downloads_approx": false,
+      "updated": "2026-12-24",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Best deals ranked by profit and sales speed",
+        "Vendor flips and disenchant deals",
+        "Undercut alerts",
+        "Low-cost profession leveling route",
+        "Cheapest way to fill crates and writs",
+        "Tracks profit from purchase to sale"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "vendorfloor",
+      "name": "VendorFloor",
+      "jobs": [
+        "flip",
+        "sell"
+      ],
+      "text": "Finds auctions priced below their vendor, disenchant or crafting value. Also replaces the buying and selling windows.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 31973,
+      "downloads_approx": false,
+      "updated": "2026-12-25",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/Bencepo/VendorFloor",
+      "before_forever": false,
+      "features": [
+        "Finds items below vendor or disenchant value",
+        "Finds items far below their usual price",
+        "21-day price history",
+        "Crate and writ costs with a goal planner",
+        "One-click posting and undercut check",
+        "Profit statistics and shopping lists"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "forever-ledger",
+      "name": "Forever Ledger",
+      "jobs": [
+        "flip"
+      ],
+      "text": "Finds vendor flips, disenchant deals and other bargains, with a queue for buying them.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 19300,
+      "downloads_approx": true,
+      "updated": null,
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Shows the best use for an item: sell, vendor, disenchant or craft",
+        "Vendor flips with a one-click buying queue",
+        "Crafts, conversions and deals in one list",
+        "Alerts for watched items",
+        "Shopping lists that show what you own",
+        "History of gold, sales and purchases"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "craftprofit",
+      "name": "CraftProfit",
+      "jobs": [
+        "craft"
+      ],
+      "text": "Shows crafting profit without needing another price addon.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 16500,
+      "downloads_approx": true,
+      "updated": null,
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Profit shown on each recipe",
+        "Profit from the auction house or a vendor",
+        "Shows which trainer recipes are worth learning",
+        "Counts reagents you can craft for less",
+        "Shopping list for missing reagents",
+        "Can use Auctionator or TSM prices"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "goldcraftforever",
+      "name": "GoldCraftForever",
+      "jobs": [
+        "craft",
+        "price",
+        "track"
+      ],
+      "text": "Measures how many items really sell per day at each auction house, then plans what to buy, craft and post.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 15107,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Daily plan of what to buy, craft and post",
+        "Shows how many items sell each day",
+        "Covers all three auction houses",
+        "Planner for a gold goal",
+        "More than 2,400 recipes built in",
+        "Hourly prices with the optional companion app"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "crate-expectations-waylaid-crate-and-craftsmans",
+      "name": "Crate Expectations",
+      "jobs": [
+        "writs"
+      ],
+      "text": "Hover over a crate or writ to see its total cost, the cheapest way to fill it and the gold per reputation point.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 15000,
+      "downloads_approx": true,
+      "updated": null,
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Total cost of a crate or writ in its tooltip",
+        "Cheapest way to fill it",
+        "Gold per reputation point"
+      ],
+      "features_partial": true
+    },
+    {
+      "slug": "ah-flip-forever",
+      "name": "AH Flip Forever",
+      "jobs": [
+        "flip"
+      ],
+      "text": "Scans for gear worth disenchanting and items listed below vendor price.",
+      "standalone": false,
+      "needs": "Auctionator",
+      "downloads": 14720,
+      "downloads_approx": false,
+      "updated": "2026-12-24",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Finds gear worth disenchanting",
+        "Finds items below vendor price",
+        "Profit and return for each listing",
+        "Repeats scans while the auction house is open",
+        "Learns from your own disenchants"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "mailworthy",
+      "name": "Mailworthy",
+      "jobs": [
+        "sell"
+      ],
+      "text": "One click at the mailbox sends everything worth auctioning to your bank alt and leaves the vendor items in your bags.",
+      "standalone": false,
+      "needs": "Auctionator for auction prices",
+      "downloads": 14351,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/sjdodge123/mailworthy",
+      "before_forever": false,
+      "features": [
+        "Sends valuable items to your bank alt in one click",
+        "Sends crafting materials to friends and guildmates",
+        "Compares auction, vendor and disenchant value",
+        "Explains why each item is mailed or kept",
+        "Marks what is left to sell to a vendor",
+        "Works with a controller"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "ah-analyzer-pro",
+      "name": "AHSentinel",
+      "jobs": [
+        "flip",
+        "price"
+      ],
+      "text": "Market scan, price history, alerts and a sniper. Its author still calls it a beta.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 9651,
+      "downloads_approx": false,
+      "updated": "2026-12-15",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Daily list of your best next steps",
+        "Price history, trends and crash warnings",
+        "Estimates how many sell each day",
+        "Sniper and disenchant deals",
+        "Overview of everything you own and its value",
+        "Shares prices with your guild or group"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "forevertrading",
+      "name": "ForeverTrading",
+      "jobs": [
+        "price",
+        "craft"
+      ],
+      "text": "Looks like a stock exchange: price charts, order books, crafting profit and signals to buy, craft or sell.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 9481,
+      "downloads_approx": false,
+      "updated": "2026-12-23",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/thewoolfi/ForeverTrading",
+      "before_forever": false,
+      "features": [
+        "Price and profit charts for each item",
+        "Order book that shows the cost of larger amounts",
+        "Signals to sell, craft or buy",
+        "Price alerts with sound",
+        "Cost and margin for each recipe",
+        "Value of all your characters' items"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "hive-farm",
+      "name": "HIVE Farm",
+      "jobs": [
+        "farm"
+      ],
+      "text": "Gold per hour, loot value, a dungeon timer and instance lockouts, with stats to compare spots and runs.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 7693,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "source": "https://github.com/hive-guild/hive-farm",
+      "reddit": "https://www.reddit.com/r/wowaddons/comments/1yib02i/",
+      "before_forever": false,
+      "features": [
+        "Live gold per hour and loot value",
+        "Compares your last 30 sessions",
+        "Best times and gold per dungeon route",
+        "Countdown for the dungeon limit",
+        "Sells loot at the vendor after a review",
+        "Works with eight price addons"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "profitcrafterforever",
+      "name": "ProfitCrafter Forever",
+      "jobs": [
+        "craft"
+      ],
+      "text": "Builds a crafting plan from your recipes, your gold and current prices, then walks you through it.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 5316,
+      "downloads_approx": false,
+      "updated": "2026-12-02",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Builds a crafting plan from your gold and recipes",
+        "One key for the next step",
+        "Ranks recipes by profit",
+        "Only plans crafts that are likely to sell",
+        "Directions to vendors and trainers",
+        "Skill-up mode"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "foreverprofit",
+      "name": "ForeverProfit",
+      "jobs": [
+        "craft"
+      ],
+      "text": "Sorts your recipes by profit, with a shopping list, craft queue and leveling mode.",
+      "standalone": false,
+      "needs": "Auctionator",
+      "downloads": 4256,
+      "downloads_approx": false,
+      "updated": "2026-11-05",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "All your recipes sorted by profit",
+        "Uses vendor prices when they are cheaper",
+        "Counts reagents you can craft for less",
+        "Warns about old prices and price spikes",
+        "Craft queue and shopping list",
+        "Leveling mode by cost per skill point"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "simple-auction-value",
+      "name": "Simple Auction Value",
+      "jobs": [
+        "price",
+        "flip"
+      ],
+      "text": "Shows each auction as a percentage of market value, using 14 days of price history.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 3722,
+      "downloads_approx": false,
+      "updated": "2026-12-22",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Shows each price as a percentage of market value",
+        "14 days of price history",
+        "Highlights good deals in green",
+        "Works inside Blizzard's auction house",
+        "Optional Auctionator and TSM data"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "craft-flip-forever",
+      "name": "Craft Flip Forever",
+      "jobs": [
+        "craft"
+      ],
+      "text": "Compares selling a craft to a vendor with selling it at the auction house, and sends the materials to Auctionator.",
+      "standalone": false,
+      "needs": "Auctionator",
+      "downloads": 3658,
+      "downloads_approx": false,
+      "updated": "2026-12-24",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Compares vendor and auction house profit",
+        "Scans prices for all your recipes",
+        "Includes the full cost of materials",
+        "Sends a shopping list to Auctionator"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "paxtionhouse-forever",
+      "name": "PaxtionHouse Forever",
+      "jobs": [
+        "flip",
+        "craft",
+        "price"
+      ],
+      "text": "A sniper, flips, a profession leveling plan, craft profit and a price heatmap by day and hour.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 3185,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Sniper, vendor flips and resale deals",
+        "Finds gear by slot, level and stats",
+        "Leveling plan with trainer locations",
+        "Shows the cheapest day and hour to buy",
+        "Shares prices within your guild",
+        "Compares trade chat offers with auction prices"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "writcost",
+      "name": "WritCost",
+      "jobs": [
+        "writs"
+      ],
+      "text": "Adds the cost of filling a writ or crate to its tooltip, and the turn-in zone for most writs.",
+      "standalone": false,
+      "needs": "Auctionator or SnapPrice",
+      "downloads": 2826,
+      "downloads_approx": false,
+      "updated": "2026-11-25",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Compares buying and crafting for each writ",
+        "Shows the cheapest bundle for each crate",
+        "Price per Merchant's Favor",
+        "Counts reagents you can craft for less",
+        "Shows where to deliver most writs"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "farmin-forever",
+      "name": "Farmin' Forever",
+      "jobs": [
+        "farm"
+      ],
+      "text": "Tracks loot, gold and XP per hour by zone, including auction and trade income.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 2300,
+      "downloads_approx": true,
+      "updated": null,
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Loot, gold and XP per hour",
+        "Results sorted by zone",
+        "Active farming time and mobs looted",
+        "Includes auction and trade income",
+        "Counts vendor sales of farmed loot"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auctionscanner",
+      "name": "AuctionScanner",
+      "jobs": [
+        "gear"
+      ],
+      "text": "Compares auction house gear with what your characters wear and recommends upgrades worth buying.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 1742,
+      "downloads_approx": false,
+      "updated": "2026-12-11",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Recommends gear upgrades you can afford",
+        "Checks class, level, talents and current gear",
+        "Covers all your alts",
+        "Shows the best upgrade and best value per slot",
+        "Ranks potions, food and other consumables",
+        "Mails gear to the right alt"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "farmgod",
+      "name": "FarmGod",
+      "jobs": [
+        "farm"
+      ],
+      "text": "Farming sessions with goals and gold per hour. Without a price addon it values loot at vendor price.",
+      "standalone": false,
+      "needs": "Auctionator or TSM for auction prices",
+      "downloads": 1343,
+      "downloads_approx": false,
+      "updated": "2026-12-20",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Gold, XP, reputation and kills per hour",
+        "Loot sorted by type and value",
+        "Tracks the materials you still need",
+        "Switches between finding herbs and minerals",
+        "Highlights nearby nodes and chests",
+        "Warns you when other farmers show up"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auction-stat-filter",
+      "name": "Auction Stat Filter",
+      "jobs": [
+        "gear"
+      ],
+      "text": "Filters auction house gear by stats, including random suffixes, in Blizzard's window and in Auctionator.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 1008,
+      "downloads_approx": false,
+      "updated": "2026-12-22",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Fades out gear without your stats",
+        "Match all, any or a minimum number of stats",
+        "Includes random suffixes such as \"of the Monkey\"",
+        "Works in Blizzard's auction house and Auctionator",
+        "Remembers your choice for all characters"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "trade-prince",
+      "name": "Trade Prince",
+      "jobs": [
+        "flip"
+      ],
+      "text": "Gives every flip a trust score for how likely it is to sell. Based on auxForever.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 875,
+      "downloads_approx": true,
+      "updated": null,
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Trust score for how likely a flip is to sell",
+        "Based on auxForever"
+      ],
+      "features_partial": true
+    },
+    {
+      "slug": "coin-forge",
+      "name": "Coin Forge",
+      "jobs": [
+        "flip",
+        "craft"
+      ],
+      "text": "Points out deals from your own scans: flips, vendor snipes, disenchants, crafts and price gaps between auction houses.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 789,
+      "downloads_approx": false,
+      "updated": "2026-12-19",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Finds flips, vendor deals and disenchants",
+        "Profit from combining or splitting essences",
+        "Suggests a price for everything in your bags",
+        "Profit for known and unlearned recipes",
+        "Marks mobs worth farming",
+        "Highlights vendor items worth reselling"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "gold-farm-tool",
+      "name": "Gold Farm Tool",
+      "jobs": [
+        "farm"
+      ],
+      "text": "Gold per hour in the open world and in dungeons, with a run timer, rare bosses and resets.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 779,
+      "downloads_approx": false,
+      "updated": "2026-12-21",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Gold per hour for farming and dungeons",
+        "Loot with auction and vendor prices",
+        "Times each dungeon run",
+        "Boss loot tables with prices",
+        "Dungeon reset counter",
+        "Gathering statistics and pool timers"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "craft-goblin",
+      "name": "Craft Goblin",
+      "jobs": [
+        "craft",
+        "flip",
+        "track"
+      ],
+      "text": "Ranks recipes by profit, finds deals and tracks your auction sales.",
+      "standalone": false,
+      "needs": "Auctionator",
+      "downloads": 747,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Recipes ranked by profit, return and margin",
+        "Price charts for up to 90 days or all time",
+        "Highest price to pay for each reagent",
+        "Finds reagents and crafts below their usual price",
+        "Profession cooldown timers for all characters",
+        "Undercut alerts and sales history"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "session-analytics",
+      "name": "Session Analytics",
+      "jobs": [
+        "farm"
+      ],
+      "text": "XP and gold per hour on a small bar, plus advice on where to farm and what to sell.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 626,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "XP and gold per hour with a live bar",
+        "Shows where to sell each item",
+        "Best zones and mobs for your level",
+        "Dungeon scoreboard and run times",
+        "Marks gear upgrades in your bags",
+        "Item wishlist with drop alerts"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "forever-auction-suite",
+      "name": "Forever Auction Suite",
+      "jobs": [
+        "sell",
+        "flip",
+        "track"
+      ],
+      "text": "Puts quick posting, shopping lists, flip scans, undercut checks and a sales ledger in one window.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 357,
+      "downloads_approx": false,
+      "updated": "2026-12-06",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "One-click posting from your bags",
+        "Vendor, disenchant and resale deals",
+        "Saved shopping lists",
+        "Finds and cancels undercut auctions",
+        "Sales and purchase history"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auctiondesk",
+      "name": "Auction Desk",
+      "jobs": [
+        "sell",
+        "flip",
+        "craft"
+      ],
+      "text": "Adds tabs for quick buying, quick selling, flipping, crafting and market prices to the normal auction house.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 342,
+      "downloads_approx": false,
+      "updated": "2026-12-23",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Shows the total cost for the amount you need",
+        "Posts just below the cheapest listing",
+        "Flips with profit after the auction cut",
+        "30-day price charts",
+        "Crafting costs in the profession window"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "forever-vendor-flip-fvf",
+      "name": "Forever Vendor Flip",
+      "jobs": [
+        "flip",
+        "writs"
+      ],
+      "text": "Vendor flips and crafts, plus the cheapest crates and writs grouped by turn-in zone.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 286,
+      "downloads_approx": false,
+      "updated": "2026-12-17",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Finds items below vendor price",
+        "Shows which of your recipes make a profit",
+        "Cheapest way to fill each crate",
+        "Writs grouped by delivery zone",
+        "Shows what changed since your last scan",
+        "Favorites and 11 languages"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auctionanalyst",
+      "name": "AuctionAnalyst",
+      "jobs": [
+        "price",
+        "craft"
+      ],
+      "text": "Builds a price history from your own scans, with charts and a warning when you post too low.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 169,
+      "downloads_approx": false,
+      "updated": "2026-12-18",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Price charts from 12 hours to 90 days",
+        "Blocks posts that are priced too low",
+        "Watchlist and biggest price moves",
+        "Marks and cancels undercut auctions",
+        "Profit for each recipe"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auctionado",
+      "name": "Auctionado",
+      "jobs": [
+        "track",
+        "price"
+      ],
+      "text": "Shows fees and real profit before you post, and every gold movement across your characters.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 165,
+      "downloads_approx": false,
+      "updated": "2026-12-23",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Shows fees and real profit before you post",
+        "30 days of price history",
+        "Shopping list with target prices",
+        "Undercut check with keyboard control",
+        "Gold history for all your characters",
+        "Tracks items that keep coming back unsold"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "community-auction-house",
+      "name": "Community Auction House",
+      "jobs": [
+        "price"
+      ],
+      "text": "Shares fresh auction scans between players, so not everyone has to scan. Feeds Auctionator and FojjiCore.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 63,
+      "downloads_approx": false,
+      "updated": "2026-12-26",
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "before_forever": false,
+      "features": [
+        "Gets newer scans from other players",
+        "Shares scans with your guild, party or region",
+        "Works with Auctionator and FojjiCore",
+        "Adjustable price tooltips"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "goldstep",
+      "name": "Goldstep",
+      "jobs": [
+        "track",
+        "price"
+      ],
+      "text": "Explains in plain words what sold, what is coming by mail and whether a price is cheap. Uses Auctionator's prices.",
+      "standalone": false,
+      "needs": "Auctionator",
+      "downloads": null,
+      "downloads_approx": true,
+      "updated": null,
+      "all_versions": false,
+      "tested": false,
+      "verdict": "",
+      "reddit": "https://www.reddit.com/r/wowaddons/comments/1y58vh6/",
+      "features": [
+        "Explains what sold and what is still in the mail",
+        "Shows whether a price is cheap"
+      ],
+      "features_partial": true
+    },
+    {
+      "slug": "auctionator",
+      "name": "Auctionator",
+      "jobs": [
+        "sell",
+        "price"
+      ],
+      "text": "The usual starting point: prices in tooltips, shopping lists, quick posting and undercut scans. Many addons here need it.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 231764165,
+      "downloads_approx": false,
+      "updated": "2026-12-25",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "before_forever": true,
+      "features": [
+        "Auction prices in tooltips",
+        "Shopping lists with many search filters",
+        "Warns before you post too low",
+        "Finds and cancels undercut auctions",
+        "Crafting costs and profits"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "tradeskill-master",
+      "name": "TradeSkillMaster",
+      "jobs": [
+        "sell",
+        "craft"
+      ],
+      "text": "Groups and rules for buying, posting and crafting in bulk. Powerful, but takes time to set up.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 66298201,
+      "downloads_approx": false,
+      "updated": "2026-12-22",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "before_forever": true,
+      "features": [
+        "Groups and rules for the items you trade",
+        "Crafting queue sorted by profit",
+        "Shows how to get missing materials",
+        "Sales, expenses and incoming gold",
+        "Bulk mailing, vendoring and disenchanting"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "auction-house-database",
+      "name": "Auction House DataBase",
+      "jobs": [
+        "price"
+      ],
+      "text": "Scans the auction house, draws a price graph for every item and warns you before you list something below vendor price.",
+      "standalone": false,
+      "needs": null,
+      "downloads": 817664,
+      "downloads_approx": false,
+      "updated": "2026-12-06",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "before_forever": true,
+      "features": [
+        "Price graph for up to 180 days",
+        "Separate prices for all three auction houses",
+        "Shares prices between your own accounts",
+        "Warns when a vendor would pay more",
+        "Shows when the next full scan is possible"
+      ],
+      "features_partial": false
+    },
+    {
+      "slug": "lootappraiser-reloaded",
+      "name": "LootAppraiser Reloaded",
+      "jobs": [
+        "farm"
+      ],
+      "text": "Values what you loot while farming, using the price source you choose.",
+      "standalone": false,
+      "needs": "Auctionator, Oribos Exchange or TSM for prices",
+      "downloads": 814507,
+      "downloads_approx": false,
+      "updated": "2026-11-13",
+      "all_versions": true,
+      "tested": false,
+      "verdict": "",
+      "before_forever": true,
+      "features": [
+        "Values your loot as you pick it up",
+        "Total loot value for potential gold per hour",
+        "Filters loot by item quality",
+        "Sound alert for valuable items",
+        "Optional auto-sell and auto-repair"
+      ],
+      "features_partial": false
+    }
+  ],
+  "websites": [
+    {
+      "name": "wowfah",
+      "url": "https://wowfah.com/",
+      "text": "Hourly prices, price history and sales for all Forever auction houses."
+    },
+    {
+      "name": "AHledger",
+      "url": "https://ahledger.com/",
+      "text": "Price history, how fast items sell and current deals, from player scans."
+    },
+    {
+      "name": "WoW Forever Auction",
+      "url": "https://wowforeverauction.com/",
+      "text": "Prices, crafting profit, profession leveling costs and writs."
+    },
+    {
+      "name": "WoWAuctions",
+      "url": "https://www.wowauctions.net/",
+      "text": "Prices, crafting profit and price alerts for Forever, Retail and Classic."
+    },
+    {
+      "name": "Forever Anvil",
+      "url": "https://foreveranvil.com/",
+      "text": "Leveling costs at today's prices, crafting profit and gear upgrades."
+    },
+    {
+      "name": "AuctionFlip",
+      "url": "https://auctionflip.info/",
+      "text": "Prices, trends and flips for EU and US, updated hourly."
+    },
+    {
+      "name": "Forever Gold",
+      "url": "https://forevergold.dad/",
+      "text": "Mob camps, gathering zones and crafts ranked by gold per hour."
+    },
+    {
+      "name": "WarcraftMaps",
+      "url": "https://warcraftmaps.com/auction-house",
+      "text": "Every item's price across the auction houses."
+    },
+    {
+      "name": "Out of Games",
+      "url": "https://outof.games/realms/forever/auctions/",
+      "text": "Prices, price movers and an overview of each market."
+    }
+  ]
+}

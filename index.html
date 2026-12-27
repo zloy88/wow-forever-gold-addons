@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52 gold-making addons for WoW: Forever, sorted by what they do</title>
+<meta name="description" content="Compare auction house, crafting, farming and gold tracking addons for World of Warcraft: Forever, with features, download counts and last release dates.">
+<link rel="canonical" href="https://zloy88.github.io/wow-forever-gold-addons/">
+<meta property="og:title" content="52 gold-making addons for WoW: Forever, sorted by what they do">
+<meta property="og:description" content="Compare auction house, crafting, farming and gold tracking addons for World of Warcraft: Forever, with features, download counts and last release dates.">
+<meta property="og:url" content="https://zloy88.github.io/wow-forever-gold-addons/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2322408f'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#1b2130;--soft:#566073;--blue:#22408f;--ground:#f4f5f7;--line:#dde1e8;--edge:#8b94a5}
+*{box-sizing:border-box}
+[hidden],html:not(.has-js) .js{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:75rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0}
+ul{padding:0}
+a{color:var(--blue);text-underline-offset:.18em}
+a:hover{color:#101f4d}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+header,footer{background:#fff}
+header{border-bottom:1px solid var(--line)}
+header .wrap{padding-top:2rem;padding-bottom:2rem}
+h1{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.15;letter-spacing:-.02em}
+header p{margin-top:.5rem;max-width:45rem;font-size:1.125rem;color:var(--soft);text-wrap:balance}
+h2{font-size:1.625rem;line-height:1.2}
+.layout{display:grid;grid-template-columns:14.5rem minmax(0,1fr);gap:3rem;padding-top:2rem;padding-bottom:4rem}
+html:not(.has-js) .layout{grid-template-columns:minmax(0,1fr)}
+nav{display:flex;flex-direction:column;gap:1.75rem}
+nav h2{font-size:1rem;margin-bottom:.5rem}
+.jobs{display:grid;gap:2px}
+.jobs button{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 .75rem;border:0;border-radius:.5rem;background:none;font-weight:600;text-align:left;cursor:pointer}
+.jobs button:hover{background:#e4e8f1}
+.jobs i{font-style:normal;font-weight:400}
+.jobs [aria-pressed=true],.jobs [aria-pressed=true]:hover{background:var(--blue);color:#fff}
+.checks{display:grid}
+label{display:flex;align-items:center;gap:.625rem;cursor:pointer}
+.checks label{min-height:2.75rem}
+input[type=checkbox]{flex:none;width:1.25rem;height:1.25rem;margin:0;accent-color:var(--blue)}
+input:disabled,input:disabled+span{opacity:.45;cursor:default}
+.tools{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.75rem}
+.tools input,.tools select{width:100%;height:3rem;padding:0 1rem;background:#fff;border:1px solid var(--edge);border-radius:.5rem}
+.tools input{flex:1 1 16rem;min-width:0}
+.tools input::placeholder{color:var(--soft);opacity:1}
+.sort{flex:0 1 14.5rem;position:relative}
+.sort select{padding-right:2.75rem;appearance:none;-webkit-appearance:none;cursor:pointer}
+.sort svg{position:absolute;right:1.125rem;top:1.25rem;pointer-events:none}
+.title{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .75rem;margin-bottom:.75rem}
+.title span,.note,dt,.small,.head{color:var(--soft)}
+.box{background:#fff;border:1px solid var(--line);border-radius:.75rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 5.75rem 6.5rem 5.25rem;column-gap:1.5rem;align-items:start}
+html:not(.has-js) .row{grid-template-columns:minmax(0,1fr) 5.75rem 6.5rem}
+.head{padding:.75rem 1.5rem;border-bottom:1px solid var(--line);font-size:.9375rem}
+.list,.sites{list-style:none}
+.addon{padding:1.125rem 1.5rem .625rem;border-top:1px solid var(--line)}
+.addon.first{border-top:0}
+.num{text-align:right}
+.dl,.up{font-variant-numeric:tabular-nums}
+.small{display:none;font-size:.875rem}
+.add{gap:.5rem}
+h3{font-size:1.125rem;line-height:1.35}
+h3 button{padding:0;border:0;background:none;color:var(--blue);font-weight:inherit;text-align:left;cursor:pointer}
+.text{margin-top:.25rem;max-width:35rem}
+summary{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;color:var(--blue);font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+[open]>summary svg{transform:rotate(180deg)}
+.hide,[open] .show{display:none}
+[open] .hide{display:inline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.panel{margin:.25rem 0 .75rem;padding:1.125rem 1.25rem;border-radius:.5rem;background:var(--ground)}
+h4{margin-bottom:.5rem;font-size:1rem}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17.5rem,100%),1fr));gap:.375rem 2rem;padding-left:1.25rem;list-style:disc}
+.panel dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12.5rem,100%),1fr));gap:.875rem 2rem}
+.features+dl{margin-top:1.125rem;padding-top:1rem;border-top:1px solid #d3d8e1}
+.panel p{margin-top:.875rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+.links a:first-child,.sites a{font-weight:600}
+.btn{min-height:2.75rem;padding:0 1.25rem;border:1px solid var(--edge);border-radius:.5rem;background:#fff;font-weight:600;cursor:pointer}
+.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.bar{position:sticky;bottom:.75rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.625rem 1.25rem;margin-top:1.25rem;padding:.75rem .75rem .75rem 1.25rem;border-radius:.75rem;background:var(--ink);color:#fff}
+.bar span{flex:1 1 12rem}
+.bar .btn{color:var(--ink);border:0}
+.between{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:1rem}
+.scroll{overflow-x:auto}
+table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0}
+th,td{padding:.875rem 1.25rem;text-align:left;vertical-align:top;font-weight:400}
+th{color:var(--soft)}
+thead th:first-child{width:10rem}
+thead th+th{color:var(--ink);font-size:1.125rem;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+tbody th,tbody td{border-top:1px solid var(--line)}
+td .features{display:flex;flex-direction:column;padding-left:1rem}
+.remove{display:block;min-height:2.75rem;padding:0;border:0;background:none;color:var(--soft);text-decoration:underline;cursor:pointer}
+section.prices{margin-top:4rem}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:1.5rem 2rem;margin-top:1.25rem}
+.sites p{color:var(--soft)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18.75rem,100%),1fr));gap:1.5rem 3rem;padding-top:2.25rem;padding-bottom:2.25rem}
+footer h2{margin-bottom:.375rem;font-size:1.125rem}
+@media(max-width:56.25rem){.layout{grid-template-columns:minmax(0,1fr);gap:1.75rem}.jobs{grid-template-columns:repeat(auto-fill,minmax(9.875rem,1fr))}.checks{grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}}
+@media(max-width:40rem){.head{display:none}.row,html:not(.has-js) .row{grid-template-columns:auto auto minmax(0,1fr);row-gap:.75rem}.row>:first-child{grid-column:1/-1}.num{text-align:left}.small{display:block}.add{justify-self:end}.sort{flex-basis:100%}th,td{padding:.75rem .5rem;font-size:.9375rem}thead th:first-child{width:5.25rem}thead th+th{font-size:.9375rem}}
+</style>
+<script>document.documentElement.className='has-js'</script>
+</head>
+<body>
+<header><div class="wrap">
+<h1>WoW:&nbsp;Forever gold addons</h1>
+<p>Find an addon for flipping, crafting or farming, and compare up to three side by side.</p>
+</div></header>
+<div class="wrap layout">
+<nav class="js" aria-label="Filter addons">
+<div><h2>What do you want to do?</h2><div class="jobs"><button type="button" data-job="" aria-pressed="true"><span>All addons</span><i>52</i></button><button type="button" data-job="flip" aria-pressed="false"><span>Flipping</span><i>17</i></button><button type="button" data-job="craft" aria-pressed="false"><span>Crafting</span><i>19</i></button><button type="button" data-job="farm" aria-pressed="false"><span>Gold per hour</span><i>11</i></button><button type="button" data-job="price" aria-pressed="false"><span>Item prices</span><i>16</i></button><button type="button" data-job="sell" aria-pressed="false"><span>Buy and post</span><i>8</i></button><button type="button" data-job="track" aria-pressed="false"><span>Gold tracking</span><i>9</i></button><button type="button" data-job="writs" aria-pressed="false"><span>Crates and writs</span><i>6</i></button><button type="button" data-job="gear" aria-pressed="false"><span>Gear upgrades</span><i>2</i></button></div></div>
+<div><h2>Show only</h2><div class="checks">
+<label><input type="checkbox" data-only="alone"><span>Works on its own</span></label>
+<label><input type="checkbox" data-only="fresh"><span>Updated this week</span></label>
+<label><input type="checkbox" data-only="open"><span>Has source code</span></label>
+</div></div>
+</nav>
+<main>
+<div id="listview">
+<div class="tools js">
+<input type="search" id="q" aria-label="Search addons" placeholder="Search by name or feature" autocomplete="off">
+<div class="sort"><select id="sort" aria-label="Sort addons"><option value="dl">Most downloads</option><option value="up">Latest release</option><option value="az">Name A to Z</option></select>
+<svg aria-hidden="true" width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg></div>
+</div>
+<div class="title"><h2 id="heading">All addons</h2><span id="status" role="status">52 addons</span></div>
+<div class="box" id="box">
+<div class="row head" aria-hidden="true"><div>Addon</div><div class="num">Downloads</div><div>Last release</div><div class="js">Compare</div></div>
+<ul class="list" id="list">
+<li class="addon" id="addon-goldscout" data-jobs="farm craft" data-dl="864772" data-old="0" data-up="2026-12-26" data-alone="1" data-fresh="1" data-open="1">
+<div class="row"><div><h3>GoldScout</h3><p class="text">Ranks what your current character could farm or craft right now, by level, class and professions. An optional companion app adds hourly prices.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">864,772</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare GoldScout"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of GoldScout</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Farms ranked by estimated gold per hour</li><li>Drop rates and loot value for each mob</li><li>Recipes ranked by profit per craft</li><li>Its own one-click auction house scan</li><li>Marks bag items worth auctioning</li><li>Hourly prices with the optional companion app</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour, Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Yield, HIVE Farm, Farmin&#x27; Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/goldscout" rel="noopener" data-goatcounter-click="addon-goldscout">Open on CurseForge</a><a href="https://github.com/Alkhara/GoldScout-WoW" rel="noopener" data-goatcounter-click="source-goldscout">Source code</a></p></div></details></li>
+<li class="addon" id="addon-waylaidcost" data-jobs="writs" data-dl="319955" data-old="0" data-up="2026-12-09" data-alone="1" data-fresh="0" data-open="0">
+<div class="row"><div><h3>WaylaidCost</h3><p class="text">Compares Waylaid Crates and Craftsman&#x27;s Writs by cost and reward, so you can see the cheapest way to fill each one.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">319,955</span></div>
+<div><span class="small">Last release</span><span class="up">9 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare WaylaidCost"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of WaylaidCost</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Highlights the best value crate or writ</li><li>Cost per Favor or reputation point</li><li>Quick scan for estimates, full scan for details</li><li>Shows missing materials in tooltips</li><li>Estimates the gold needed for a Favor or reputation goal</li><li>Searches all needed goods with Auctionator</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crates and writs</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Crate Expectations, WritCost, MasterCrafter Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/waylaidcost" rel="noopener" data-goatcounter-click="addon-waylaidcost">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-forevergold" data-jobs="track farm" data-dl="266636" data-old="0" data-up="2026-12-26" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>ForeverGold</h3><p class="text">Records every gold change with its source, zone and character. Also shows gold per hour and the profit on your own auctions.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">266,636</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare ForeverGold"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of ForeverGold</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Income and spending by source, zone, character and day</li><li>Gold per hour for farm and dungeon runs</li><li>Profit per item after auction fees</li><li>Gold goal with progress and time estimate</li><li>Dungeon reset counter</li><li>Shows which enemies pay best</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold tracking, Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Auctionado, Goldstep, GoldScout</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/forevergold" rel="noopener" data-goatcounter-click="addon-forevergold">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-mastercrafter-forever" data-jobs="craft writs track" data-dl="223799" data-old="0" data-up="2026-12-26" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>MasterCrafter Forever</h3><p class="text">Profession leveling guides and a recipe book with crafting profit, plus writs, crates and gold accounting.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">223,799</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare MasterCrafter Forever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of MasterCrafter Forever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Leveling guides for ten professions</li><li>Cost and missing materials for each step</li><li>Recipe book with skill-up chances</li><li>Profit for each craft</li><li>Gold earned and spent per profession</li><li>Shopping list and overview of your alts</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting, Crates and writs, Gold tracking</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>GoldCraftForever, Craft Goblin, Craftonomics</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/mastercrafter-forever" rel="noopener" data-goatcounter-click="addon-mastercrafter-forever">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-yield" data-jobs="farm" data-dl="136727" data-old="0" data-up="2026-12-18" data-alone="1" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Yield</h3><p class="text">Tracks gold, items, kills and gathers per hour, drop rates and which spots pay best. The clock pauses when you go AFK.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">136,727</span></div>
+<div><span class="small">Last release</span><span class="up">18 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Yield"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Yield</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Gold, items, kills and gathers per hour</li><li>Drop rates for each mob</li><li>Best farming spots by zone</li><li>Pauses when you go AFK</li><li>Compares past sessions and exports to CSV</li><li>Goals for gold or item counts</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>GoldScout, HIVE Farm, Farmin&#x27; Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/yield" rel="noopener" data-goatcounter-click="addon-yield">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-forever-profiteer" data-jobs="flip craft farm" data-dl="103903" data-old="0" data-up="2026-12-22" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Forever Profiteer</h3><p class="text">Finds flips between your faction&#x27;s auction house and Blackwater, and covers sniping, crafting and disenchanting. An optional desktop app adds hourly prices.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">103,903</span></div>
+<div><span class="small">Last release</span><span class="up">22 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Forever Profiteer"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 7 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Forever Profiteer</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Flips within and between auction houses</li><li>Trust score that warns about bait listings</li><li>Sniper for underpriced and vendor-profit items</li><li>Disenchant deals with chances and risk</li><li>Gear planner and upgrade finder</li><li>Farm tracker with a gold goal</li><li>Hourly prices with the optional desktop app</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Crafting, Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Auctionator: Profiteer, Auction Flip, PaxtionHouse Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/forever-profiteer" rel="noopener" data-goatcounter-click="addon-forever-profiteer">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-ahledger" data-jobs="price craft" data-dl="97627" data-old="0" data-up="2026-12-21" data-alone="0" data-fresh="1" data-open="1">
+<div class="row"><div><h3>AHledger</h3><p class="text">Shows price, 7-day change and how fast an item sells in its tooltip, fed by scans that players share.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">97,627</span></div>
+<div><span class="small">Last release</span><span class="up">21 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare AHledger"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of AHledger</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Median price and 7-day change in tooltips</li><li>Shows how fast an item sells</li><li>Suggests a price and warns about undercuts</li><li>Watchlist with price alerts</li><li>Recipes ranked by margin and daily profit</li><li>Shopping lists and a sales ledger</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices, Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>ForeverTrading, AuctionAnalyst, Goldwright</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/ahledger" rel="noopener" data-goatcounter-click="addon-ahledger">Open on CurseForge</a><a href="https://github.com/DeepCapt/ahledger-sync" rel="noopener" data-goatcounter-click="source-ahledger">Source code</a></p></div></details></li>
+<li class="addon" id="addon-auctionator-vendor-sniper-crafting" data-jobs="flip craft writs" data-dl="82967" data-old="0" data-up="2026-12-25" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Auctionator: Profiteer</h3><p class="text">Finds vendor and disenchant deals, watches for cheap materials and shows crafting profit, all in one extra auction house tab.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">82,967</span></div>
+<div><span class="small">Last release</span><span class="up">25 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auctionator: Profiteer"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auctionator: Profiteer</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Items below vendor price, with one-click buying</li><li>Disenchant deals with the risk of a loss</li><li>Finds crafting materials below your price limit</li><li>Leveling gear you can sell back at little loss</li><li>Shows which crafts make money</li><li>Tabs for Merchant&#x27;s Favor, writs and Darkmoon</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Crafting, Crates and writs</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auction Flip, PaxtionHouse Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auctionator-vendor-sniper-crafting" rel="noopener" data-goatcounter-click="addon-auctionator-vendor-sniper-crafting">Open on CurseForge</a><a href="https://www.reddit.com/r/wowaddons/comments/1yjcats/" rel="noopener" data-goatcounter-click="reddit-auctionator-vendor-sniper-crafting">Reddit post</a></p></div></details></li>
+<li class="addon" id="addon-auxforever" data-jobs="sell price" data-dl="70960" data-old="0" data-up="2026-12-10" data-alone="1" data-fresh="0" data-open="1">
+<div class="row"><div><h3>auxForever</h3><p class="text">A rebuild of the classic aux addon: fast searches with filters, price history and one-click posting.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">70,960</span></div>
+<div><span class="small">Last release</span><span class="up">10 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare auxForever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of auxForever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Search filters and saved searches</li><li>Sniper for good deals</li><li>Price history from your own scans</li><li>Posting tools</li><li>Material costs in the profession window</li><li>Hourly prices with an optional companion app</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Buy and post, Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Mailworthy, Forever Auction Suite, Auction Desk</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auxforever" rel="noopener" data-goatcounter-click="addon-auxforever">Open on CurseForge</a><a href="https://github.com/TylerHampton/aux-forever" rel="noopener" data-goatcounter-click="source-auxforever">Source code</a></p></div></details></li>
+<li class="addon" id="addon-goldcap-gg" data-jobs="flip price track" data-dl="54800" data-old="0" data-up="" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>GoldCap.gg</h3><p class="text">Flags auctions below vendor price and tracks what you sold. Its page says it needs the companion app to work fully.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">~54,800</span></div>
+<div><span class="small">Last release</span><span class="up">Unknown</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare GoldCap.gg"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of GoldCap.gg</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Finds deals and checks the live price before you buy</li><li>Suggests what to post and at what price</li><li>Tracks sales after the auction house cut</li><li>Price tooltips in 11 languages</li><li>Companion app adds prices from other players</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Item prices, Gold tracking</dd></div><div><dt>Other addons</dt><dd class="needs">Needs GoldCap companion app for all features</dd></div><div><dt>Similar addons</dt><dd>Auction Flip, AHSentinel, PaxtionHouse Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/goldcap-gg" rel="noopener" data-goatcounter-click="addon-goldcap-gg">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-goldwright" data-jobs="price sell" data-dl="50769" data-old="0" data-up="2026-12-15" data-alone="0" data-fresh="0" data-open="1">
+<div class="row"><div><h3>Goldwright</h3><p class="text">Shows the normal price and daily sales in tooltips, and suggests a fast, typical or patient price when you post.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">50,769</span></div>
+<div><span class="small">Last release</span><span class="up">15 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Goldwright"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Goldwright</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Current and normal price in tooltips</li><li>Shows how many sell each day</li><li>Suggests a fast, typical or patient price</li><li>Cancels undercut auctions</li><li>Shopping lists you can share</li><li>Daily price data for your region</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices, Buy and post</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Goldwright Data for your region</dd></div><div><dt>Similar addons</dt><dd>AHledger, ForeverTrading, Simple Auction Value</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/goldwright" rel="noopener" data-goatcounter-click="addon-goldwright">Open on CurseForge</a><a href="https://github.com/goldwrightapp/goldwright-addon" rel="noopener" data-goatcounter-click="source-goldwright">Source code</a></p></div></details></li>
+<li class="addon" id="addon-foreverflip" data-jobs="flip" data-dl="45399" data-old="0" data-up="2026-12-26" data-alone="1" data-fresh="1" data-open="1">
+<div class="row"><div><h3>ForeverFlip</h3><p class="text">Shows profit after fees, estimated sales per day and the chance to sell, then checks the live price before you buy.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">45,399</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare ForeverFlip"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of ForeverFlip</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Profit after fees, before you buy</li><li>Estimated sales per day</li><li>Checks each deal against the live price</li><li>Sniper, vendor deals and disenchanting</li><li>Crafting and shopping list</li><li>Records what you paid and earned</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, GoldCap.gg</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/foreverflip" rel="noopener" data-goatcounter-click="addon-foreverflip">Open on CurseForge</a><a href="https://github.com/ErorNya/ForeverFlip" rel="noopener" data-goatcounter-click="source-foreverflip">Source code</a></p></div></details></li>
+<li class="addon" id="addon-craftonomics" data-jobs="craft" data-dl="41542" data-old="0" data-up="2026-12-22" data-alone="1" data-fresh="1" data-open="1">
+<div class="row"><div><h3>Craftonomics</h3><p class="text">Shows profit or loss for every craft next to your profession window, including break-even price and sale rate.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">41,542</span></div>
+<div><span class="small">Last release</span><span class="up">22 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Craftonomics"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Craftonomics</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Profit and break-even price for each craft</li><li>Skill-up cost for each recipe</li><li>Craft queue and shopping list</li><li>Sniper and undercut check</li><li>Crafting and sales log</li><li>Search saved prices away from the auction house</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>MasterCrafter Forever, CraftProfit, GoldCraftForever</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/craftonomics" rel="noopener" data-goatcounter-click="addon-craftonomics">Open on CurseForge</a><a href="https://github.com/Archydude/Craftonomics" rel="noopener" data-goatcounter-click="source-craftonomics">Source code</a></p></div></details></li>
+<li class="addon" id="addon-auction-flip" data-jobs="flip craft track" data-dl="37808" data-old="0" data-up="2026-12-24" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Auction Flip</h3><p class="text">Lists snipes, vendor flips, disenchants and profitable crafts in its own auction house tab, and tracks your profit.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">37,808</span></div>
+<div><span class="small">Last release</span><span class="up">24 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auction Flip"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auction Flip</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Best deals ranked by profit and sales speed</li><li>Vendor flips and disenchant deals</li><li>Undercut alerts</li><li>Low-cost profession leveling route</li><li>Cheapest way to fill crates and writs</li><li>Tracks profit from purchase to sale</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Crafting, Gold tracking</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, GoldCap.gg</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auction-flip" rel="noopener" data-goatcounter-click="addon-auction-flip">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-vendorfloor" data-jobs="flip sell" data-dl="31973" data-old="0" data-up="2026-12-25" data-alone="0" data-fresh="1" data-open="1">
+<div class="row"><div><h3>VendorFloor</h3><p class="text">Finds auctions priced below their vendor, disenchant or crafting value. Also replaces the buying and selling windows.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">31,973</span></div>
+<div><span class="small">Last release</span><span class="up">25 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare VendorFloor"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of VendorFloor</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Finds items below vendor or disenchant value</li><li>Finds items far below their usual price</li><li>21-day price history</li><li>Crate and writ costs with a goal planner</li><li>One-click posting and undercut check</li><li>Profit statistics and shopping lists</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Buy and post</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, GoldCap.gg</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/vendorfloor" rel="noopener" data-goatcounter-click="addon-vendorfloor">Open on CurseForge</a><a href="https://github.com/Bencepo/VendorFloor" rel="noopener" data-goatcounter-click="source-vendorfloor">Source code</a></p></div></details></li>
+<li class="addon" id="addon-forever-ledger" data-jobs="flip" data-dl="19300" data-old="0" data-up="" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Forever Ledger</h3><p class="text">Finds vendor flips, disenchant deals and other bargains, with a queue for buying them.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">~19,300</span></div>
+<div><span class="small">Last release</span><span class="up">Unknown</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Forever Ledger"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Forever Ledger</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Shows the best use for an item: sell, vendor, disenchant or craft</li><li>Vendor flips with a one-click buying queue</li><li>Crafts, conversions and deals in one list</li><li>Alerts for watched items</li><li>Shopping lists that show what you own</li><li>History of gold, sales and purchases</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, GoldCap.gg</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/forever-ledger" rel="noopener" data-goatcounter-click="addon-forever-ledger">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-craftprofit" data-jobs="craft" data-dl="16500" data-old="0" data-up="" data-alone="1" data-fresh="0" data-open="0">
+<div class="row"><div><h3>CraftProfit</h3><p class="text">Shows crafting profit without needing another price addon.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">~16,500</span></div>
+<div><span class="small">Last release</span><span class="up">Unknown</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare CraftProfit"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of CraftProfit</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Profit shown on each recipe</li><li>Profit from the auction house or a vendor</li><li>Shows which trainer recipes are worth learning</li><li>Counts reagents you can craft for less</li><li>Shopping list for missing reagents</li><li>Can use Auctionator or TSM prices</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>MasterCrafter Forever, Craftonomics, GoldCraftForever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/craftprofit" rel="noopener" data-goatcounter-click="addon-craftprofit">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-goldcraftforever" data-jobs="craft price track" data-dl="15107" data-old="0" data-up="2026-12-26" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>GoldCraftForever</h3><p class="text">Measures how many items really sell per day at each auction house, then plans what to buy, craft and post.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">15,107</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare GoldCraftForever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of GoldCraftForever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Daily plan of what to buy, craft and post</li><li>Shows how many items sell each day</li><li>Covers all three auction houses</li><li>Planner for a gold goal</li><li>More than 2,400 recipes built in</li><li>Hourly prices with the optional companion app</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting, Item prices, Gold tracking</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>MasterCrafter Forever, Craft Goblin, Craftonomics</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/goldcraftforever" rel="noopener" data-goatcounter-click="addon-goldcraftforever">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-crate-expectations-waylaid-crate-and-craftsmans" data-jobs="writs" data-dl="15000" data-old="0" data-up="" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Crate Expectations</h3><p class="text">Hover over a crate or writ to see its total cost, the cheapest way to fill it and the gold per reputation point.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">~15,000</span></div>
+<div><span class="small">Last release</span><span class="up">Unknown</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Crate Expectations"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 3 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Crate Expectations</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Total cost of a crate or writ in its tooltip</li><li>Cheapest way to fill it</li><li>Gold per reputation point</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crates and writs</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>WaylaidCost, WritCost, MasterCrafter Forever</dd></div></dl>
+<p class="note">I only found a short description of this addon. See CurseForge for more.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/crate-expectations-waylaid-crate-and-craftsmans" rel="noopener" data-goatcounter-click="addon-crate-expectations-waylaid-crate-and-craftsmans">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-ah-flip-forever" data-jobs="flip" data-dl="14720" data-old="0" data-up="2026-12-24" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>AH Flip Forever</h3><p class="text">Scans for gear worth disenchanting and items listed below vendor price.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">14,720</span></div>
+<div><span class="small">Last release</span><span class="up">24 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare AH Flip Forever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of AH Flip Forever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Finds gear worth disenchanting</li><li>Finds items below vendor price</li><li>Profit and return for each listing</li><li>Repeats scans while the auction house is open</li><li>Learns from your own disenchants</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, GoldCap.gg</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/ah-flip-forever" rel="noopener" data-goatcounter-click="addon-ah-flip-forever">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-mailworthy" data-jobs="sell" data-dl="14351" data-old="0" data-up="2026-12-26" data-alone="0" data-fresh="1" data-open="1">
+<div class="row"><div><h3>Mailworthy</h3><p class="text">One click at the mailbox sends everything worth auctioning to your bank alt and leaves the vendor items in your bags.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">14,351</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Mailworthy"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Mailworthy</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Sends valuable items to your bank alt in one click</li><li>Sends crafting materials to friends and guildmates</li><li>Compares auction, vendor and disenchant value</li><li>Explains why each item is mailed or kept</li><li>Marks what is left to sell to a vendor</li><li>Works with a controller</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Buy and post</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator for auction prices</dd></div><div><dt>Similar addons</dt><dd>auxForever, Forever Auction Suite, Auction Desk</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/mailworthy" rel="noopener" data-goatcounter-click="addon-mailworthy">Open on CurseForge</a><a href="https://github.com/sjdodge123/mailworthy" rel="noopener" data-goatcounter-click="source-mailworthy">Source code</a></p></div></details></li>
+<li class="addon" id="addon-ah-analyzer-pro" data-jobs="flip price" data-dl="9651" data-old="0" data-up="2026-12-15" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>AHSentinel</h3><p class="text">Market scan, price history, alerts and a sniper. Its author still calls it a beta.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">9,651</span></div>
+<div><span class="small">Last release</span><span class="up">15 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare AHSentinel"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of AHSentinel</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Daily list of your best next steps</li><li>Price history, trends and crash warnings</li><li>Estimates how many sell each day</li><li>Sniper and disenchant deals</li><li>Overview of everything you own and its value</li><li>Shares prices with your guild or group</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>GoldCap.gg, PaxtionHouse Forever, Forever Profiteer</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/ah-analyzer-pro" rel="noopener" data-goatcounter-click="addon-ah-analyzer-pro">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-forevertrading" data-jobs="price craft" data-dl="9481" data-old="0" data-up="2026-12-23" data-alone="1" data-fresh="1" data-open="1">
+<div class="row"><div><h3>ForeverTrading</h3><p class="text">Looks like a stock exchange: price charts, order books, crafting profit and signals to buy, craft or sell.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">9,481</span></div>
+<div><span class="small">Last release</span><span class="up">23 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare ForeverTrading"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of ForeverTrading</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Price and profit charts for each item</li><li>Order book that shows the cost of larger amounts</li><li>Signals to sell, craft or buy</li><li>Price alerts with sound</li><li>Cost and margin for each recipe</li><li>Value of all your characters&#x27; items</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices, Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>AHledger, AuctionAnalyst, Goldwright</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/forevertrading" rel="noopener" data-goatcounter-click="addon-forevertrading">Open on CurseForge</a><a href="https://github.com/thewoolfi/ForeverTrading" rel="noopener" data-goatcounter-click="source-forevertrading">Source code</a></p></div></details></li>
+<li class="addon" id="addon-hive-farm" data-jobs="farm" data-dl="7693" data-old="0" data-up="2026-12-26" data-alone="1" data-fresh="1" data-open="1">
+<div class="row"><div><h3>HIVE Farm</h3><p class="text">Gold per hour, loot value, a dungeon timer and instance lockouts, with stats to compare spots and runs.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">7,693</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare HIVE Farm"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of HIVE Farm</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Live gold per hour and loot value</li><li>Compares your last 30 sessions</li><li>Best times and gold per dungeon route</li><li>Countdown for the dungeon limit</li><li>Sells loot at the vendor after a review</li><li>Works with eight price addons</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>GoldScout, Yield, Farmin&#x27; Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/hive-farm" rel="noopener" data-goatcounter-click="addon-hive-farm">Open on CurseForge</a><a href="https://github.com/hive-guild/hive-farm" rel="noopener" data-goatcounter-click="source-hive-farm">Source code</a><a href="https://www.reddit.com/r/wowaddons/comments/1yib02i/" rel="noopener" data-goatcounter-click="reddit-hive-farm">Reddit post</a></p></div></details></li>
+<li class="addon" id="addon-profitcrafterforever" data-jobs="craft" data-dl="5316" data-old="0" data-up="2026-12-02" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>ProfitCrafter Forever</h3><p class="text">Builds a crafting plan from your recipes, your gold and current prices, then walks you through it.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">5,316</span></div>
+<div><span class="small">Last release</span><span class="up">2 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare ProfitCrafter Forever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of ProfitCrafter Forever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Builds a crafting plan from your gold and recipes</li><li>One key for the next step</li><li>Ranks recipes by profit</li><li>Only plans crafts that are likely to sell</li><li>Directions to vendors and trainers</li><li>Skill-up mode</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>MasterCrafter Forever, Craftonomics, CraftProfit</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/profitcrafterforever" rel="noopener" data-goatcounter-click="addon-profitcrafterforever">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-foreverprofit" data-jobs="craft" data-dl="4256" data-old="0" data-up="2026-11-05" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>ForeverProfit</h3><p class="text">Sorts your recipes by profit, with a shopping list, craft queue and leveling mode.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">4,256</span></div>
+<div><span class="small">Last release</span><span class="up">5 Nov 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare ForeverProfit"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of ForeverProfit</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>All your recipes sorted by profit</li><li>Uses vendor prices when they are cheaper</li><li>Counts reagents you can craft for less</li><li>Warns about old prices and price spikes</li><li>Craft queue and shopping list</li><li>Leveling mode by cost per skill point</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator</dd></div><div><dt>Similar addons</dt><dd>MasterCrafter Forever, Craftonomics, CraftProfit</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/foreverprofit" rel="noopener" data-goatcounter-click="addon-foreverprofit">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-simple-auction-value" data-jobs="price flip" data-dl="3722" data-old="0" data-up="2026-12-22" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Simple Auction Value</h3><p class="text">Shows each auction as a percentage of market value, using 14 days of price history.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">3,722</span></div>
+<div><span class="small">Last release</span><span class="up">22 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Simple Auction Value"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Simple Auction Value</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Shows each price as a percentage of market value</li><li>14 days of price history</li><li>Highlights good deals in green</li><li>Works inside Blizzard&#x27;s auction house</li><li>Optional Auctionator and TSM data</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices, Flipping</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>AHledger, Goldwright, ForeverTrading</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/simple-auction-value" rel="noopener" data-goatcounter-click="addon-simple-auction-value">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-craft-flip-forever" data-jobs="craft" data-dl="3658" data-old="0" data-up="2026-12-24" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Craft Flip Forever</h3><p class="text">Compares selling a craft to a vendor with selling it at the auction house, and sends the materials to Auctionator.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">3,658</span></div>
+<div><span class="small">Last release</span><span class="up">24 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Craft Flip Forever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 4 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Craft Flip Forever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Compares vendor and auction house profit</li><li>Scans prices for all your recipes</li><li>Includes the full cost of materials</li><li>Sends a shopping list to Auctionator</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator</dd></div><div><dt>Similar addons</dt><dd>MasterCrafter Forever, Craftonomics, CraftProfit</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/craft-flip-forever" rel="noopener" data-goatcounter-click="addon-craft-flip-forever">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-paxtionhouse-forever" data-jobs="flip craft price" data-dl="3185" data-old="0" data-up="2026-12-26" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>PaxtionHouse Forever</h3><p class="text">A sniper, flips, a profession leveling plan, craft profit and a price heatmap by day and hour.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">3,185</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare PaxtionHouse Forever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of PaxtionHouse Forever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Sniper, vendor flips and resale deals</li><li>Finds gear by slot, level and stats</li><li>Leveling plan with trainer locations</li><li>Shows the cheapest day and hour to buy</li><li>Shares prices within your guild</li><li>Compares trade chat offers with auction prices</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Crafting, Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, GoldCap.gg</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/paxtionhouse-forever" rel="noopener" data-goatcounter-click="addon-paxtionhouse-forever">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-writcost" data-jobs="writs" data-dl="2826" data-old="0" data-up="2026-11-25" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>WritCost</h3><p class="text">Adds the cost of filling a writ or crate to its tooltip, and the turn-in zone for most writs.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">2,826</span></div>
+<div><span class="small">Last release</span><span class="up">25 Nov 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare WritCost"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of WritCost</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Compares buying and crafting for each writ</li><li>Shows the cheapest bundle for each crate</li><li>Price per Merchant&#x27;s Favor</li><li>Counts reagents you can craft for less</li><li>Shows where to deliver most writs</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crates and writs</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator or SnapPrice</dd></div><div><dt>Similar addons</dt><dd>WaylaidCost, Crate Expectations, MasterCrafter Forever</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/writcost" rel="noopener" data-goatcounter-click="addon-writcost">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-farmin-forever" data-jobs="farm" data-dl="2300" data-old="0" data-up="" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Farmin&#x27; Forever</h3><p class="text">Tracks loot, gold and XP per hour by zone, including auction and trade income.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">~2,300</span></div>
+<div><span class="small">Last release</span><span class="up">Unknown</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Farmin&#x27; Forever"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Farmin&#x27; Forever</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Loot, gold and XP per hour</li><li>Results sorted by zone</li><li>Active farming time and mobs looted</li><li>Includes auction and trade income</li><li>Counts vendor sales of farmed loot</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>GoldScout, Yield, HIVE Farm</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/farmin-forever" rel="noopener" data-goatcounter-click="addon-farmin-forever">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-auctionscanner" data-jobs="gear" data-dl="1742" data-old="0" data-up="2026-12-11" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>AuctionScanner</h3><p class="text">Compares auction house gear with what your characters wear and recommends upgrades worth buying.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">1,742</span></div>
+<div><span class="small">Last release</span><span class="up">11 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare AuctionScanner"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of AuctionScanner</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Recommends gear upgrades you can afford</li><li>Checks class, level, talents and current gear</li><li>Covers all your alts</li><li>Shows the best upgrade and best value per slot</li><li>Ranks potions, food and other consumables</li><li>Mails gear to the right alt</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gear upgrades</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Auction Stat Filter</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auctionscanner" rel="noopener" data-goatcounter-click="addon-auctionscanner">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-farmgod" data-jobs="farm" data-dl="1343" data-old="0" data-up="2026-12-20" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>FarmGod</h3><p class="text">Farming sessions with goals and gold per hour. Without a price addon it values loot at vendor price.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">1,343</span></div>
+<div><span class="small">Last release</span><span class="up">20 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare FarmGod"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of FarmGod</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Gold, XP, reputation and kills per hour</li><li>Loot sorted by type and value</li><li>Tracks the materials you still need</li><li>Switches between finding herbs and minerals</li><li>Highlights nearby nodes and chests</li><li>Warns you when other farmers show up</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator or TSM for auction prices</dd></div><div><dt>Similar addons</dt><dd>GoldScout, Yield, HIVE Farm</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/farmgod" rel="noopener" data-goatcounter-click="addon-farmgod">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-auction-stat-filter" data-jobs="gear" data-dl="1008" data-old="0" data-up="2026-12-22" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Auction Stat Filter</h3><p class="text">Filters auction house gear by stats, including random suffixes, in Blizzard&#x27;s window and in Auctionator.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">1,008</span></div>
+<div><span class="small">Last release</span><span class="up">22 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auction Stat Filter"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auction Stat Filter</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Fades out gear without your stats</li><li>Match all, any or a minimum number of stats</li><li>Includes random suffixes such as &quot;of the Monkey&quot;</li><li>Works in Blizzard&#x27;s auction house and Auctionator</li><li>Remembers your choice for all characters</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gear upgrades</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>AuctionScanner</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auction-stat-filter" rel="noopener" data-goatcounter-click="addon-auction-stat-filter">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-trade-prince" data-jobs="flip" data-dl="875" data-old="0" data-up="" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Trade Prince</h3><p class="text">Gives every flip a trust score for how likely it is to sell. Based on auxForever.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">~875</span></div>
+<div><span class="small">Last release</span><span class="up">Unknown</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Trade Prince"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 2 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Trade Prince</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Trust score for how likely a flip is to sell</li><li>Based on auxForever</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, GoldCap.gg</dd></div></dl>
+<p class="note">I only found a short description of this addon. See CurseForge for more.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/trade-prince" rel="noopener" data-goatcounter-click="addon-trade-prince">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-coin-forge" data-jobs="flip craft" data-dl="789" data-old="0" data-up="2026-12-19" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Coin Forge</h3><p class="text">Points out deals from your own scans: flips, vendor snipes, disenchants, crafts and price gaps between auction houses.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">789</span></div>
+<div><span class="small">Last release</span><span class="up">19 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Coin Forge"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Coin Forge</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Finds flips, vendor deals and disenchants</li><li>Profit from combining or splitting essences</li><li>Suggests a price for everything in your bags</li><li>Profit for known and unlearned recipes</li><li>Marks mobs worth farming</li><li>Highlights vendor items worth reselling</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Forever Profiteer, Auctionator: Profiteer, Auction Flip</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/coin-forge" rel="noopener" data-goatcounter-click="addon-coin-forge">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-gold-farm-tool" data-jobs="farm" data-dl="779" data-old="0" data-up="2026-12-21" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Gold Farm Tool</h3><p class="text">Gold per hour in the open world and in dungeons, with a run timer, rare bosses and resets.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">779</span></div>
+<div><span class="small">Last release</span><span class="up">21 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Gold Farm Tool"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Gold Farm Tool</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Gold per hour for farming and dungeons</li><li>Loot with auction and vendor prices</li><li>Times each dungeon run</li><li>Boss loot tables with prices</li><li>Dungeon reset counter</li><li>Gathering statistics and pool timers</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>GoldScout, Yield, HIVE Farm</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/gold-farm-tool" rel="noopener" data-goatcounter-click="addon-gold-farm-tool">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-craft-goblin" data-jobs="craft flip track" data-dl="747" data-old="0" data-up="2026-12-26" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Craft Goblin</h3><p class="text">Ranks recipes by profit, finds deals and tracks your auction sales.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">747</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Craft Goblin"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Craft Goblin</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Recipes ranked by profit, return and margin</li><li>Price charts for up to 90 days or all time</li><li>Highest price to pay for each reagent</li><li>Finds reagents and crafts below their usual price</li><li>Profession cooldown timers for all characters</li><li>Undercut alerts and sales history</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Crafting, Flipping, Gold tracking</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator</dd></div><div><dt>Similar addons</dt><dd>MasterCrafter Forever, GoldCraftForever, Craftonomics</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/craft-goblin" rel="noopener" data-goatcounter-click="addon-craft-goblin">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-session-analytics" data-jobs="farm" data-dl="626" data-old="0" data-up="2026-12-26" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Session Analytics</h3><p class="text">XP and gold per hour on a small bar, plus advice on where to farm and what to sell.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">626</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Session Analytics"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Session Analytics</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>XP and gold per hour with a live bar</li><li>Shows where to sell each item</li><li>Best zones and mobs for your level</li><li>Dungeon scoreboard and run times</li><li>Marks gear upgrades in your bags</li><li>Item wishlist with drop alerts</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>GoldScout, Yield, HIVE Farm</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/session-analytics" rel="noopener" data-goatcounter-click="addon-session-analytics">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-forever-auction-suite" data-jobs="sell flip track" data-dl="357" data-old="0" data-up="2026-12-06" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Forever Auction Suite</h3><p class="text">Puts quick posting, shopping lists, flip scans, undercut checks and a sales ledger in one window.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">357</span></div>
+<div><span class="small">Last release</span><span class="up">6 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Forever Auction Suite"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Forever Auction Suite</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>One-click posting from your bags</li><li>Vendor, disenchant and resale deals</li><li>Saved shopping lists</li><li>Finds and cancels undercut auctions</li><li>Sales and purchase history</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Buy and post, Flipping, Gold tracking</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Auction Desk, auxForever, Mailworthy</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/forever-auction-suite" rel="noopener" data-goatcounter-click="addon-forever-auction-suite">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-auctiondesk" data-jobs="sell flip craft" data-dl="342" data-old="0" data-up="2026-12-23" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Auction Desk</h3><p class="text">Adds tabs for quick buying, quick selling, flipping, crafting and market prices to the normal auction house.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">342</span></div>
+<div><span class="small">Last release</span><span class="up">23 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auction Desk"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auction Desk</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Shows the total cost for the amount you need</li><li>Posts just below the cheapest listing</li><li>Flips with profit after the auction cut</li><li>30-day price charts</li><li>Crafting costs in the profession window</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Buy and post, Flipping, Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>Forever Auction Suite, auxForever, Mailworthy</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auctiondesk" rel="noopener" data-goatcounter-click="addon-auctiondesk">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-forever-vendor-flip-fvf" data-jobs="flip writs" data-dl="286" data-old="0" data-up="2026-12-17" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Forever Vendor Flip</h3><p class="text">Vendor flips and crafts, plus the cheapest crates and writs grouped by turn-in zone.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">286</span></div>
+<div><span class="small">Last release</span><span class="up">17 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Forever Vendor Flip"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Forever Vendor Flip</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Finds items below vendor price</li><li>Shows which of your recipes make a profit</li><li>Cheapest way to fill each crate</li><li>Writs grouped by delivery zone</li><li>Shows what changed since your last scan</li><li>Favorites and 11 languages</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Flipping, Crates and writs</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Auctionator: Profiteer, Forever Profiteer, GoldCap.gg</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/forever-vendor-flip-fvf" rel="noopener" data-goatcounter-click="addon-forever-vendor-flip-fvf">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-auctionanalyst" data-jobs="price craft" data-dl="169" data-old="0" data-up="2026-12-18" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>AuctionAnalyst</h3><p class="text">Builds a price history from your own scans, with charts and a warning when you post too low.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">169</span></div>
+<div><span class="small">Last release</span><span class="up">18 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare AuctionAnalyst"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of AuctionAnalyst</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Price charts from 12 hours to 90 days</li><li>Blocks posts that are priced too low</li><li>Watchlist and biggest price moves</li><li>Marks and cancels undercut auctions</li><li>Profit for each recipe</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices, Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>AHledger, ForeverTrading, Goldwright</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auctionanalyst" rel="noopener" data-goatcounter-click="addon-auctionanalyst">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-auctionado" data-jobs="track price" data-dl="165" data-old="0" data-up="2026-12-23" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Auctionado</h3><p class="text">Shows fees and real profit before you post, and every gold movement across your characters.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">165</span></div>
+<div><span class="small">Last release</span><span class="up">23 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auctionado"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 6 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auctionado</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Shows fees and real profit before you post</li><li>30 days of price history</li><li>Shopping list with target prices</li><li>Undercut check with keyboard control</li><li>Gold history for all your characters</li><li>Tracks items that keep coming back unsold</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold tracking, Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Goldstep, ForeverGold, GoldCap.gg</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/auctionado" rel="noopener" data-goatcounter-click="addon-auctionado">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-community-auction-house" data-jobs="price" data-dl="63" data-old="0" data-up="2026-12-26" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Community Auction House</h3><p class="text">Shares fresh auction scans between players, so not everyone has to scan. Feeds Auctionator and FojjiCore.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">63</span></div>
+<div><span class="small">Last release</span><span class="up">26 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Community Auction House"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 4 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Community Auction House</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Gets newer scans from other players</li><li>Shares scans with your guild, party or region</li><li>Works with Auctionator and FojjiCore</li><li>Adjustable price tooltips</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>AHledger, Goldwright, ForeverTrading</dd></div></dl>
+<p class="links"><a href="https://www.curseforge.com/wow/addons/community-auction-house" rel="noopener" data-goatcounter-click="addon-community-auction-house">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-goldstep" data-jobs="track price" data-dl="0" data-old="0" data-up="" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Goldstep</h3><p class="text">Explains in plain words what sold, what is coming by mail and whether a price is cheap. Uses Auctionator&#x27;s prices.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">Unknown</span></div>
+<div><span class="small">Last release</span><span class="up">Unknown</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Goldstep"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 2 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Goldstep</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Explains what sold and what is still in the mail</li><li>Shows whether a price is cheap</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold tracking, Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator</dd></div><div><dt>Similar addons</dt><dd>Auctionado, ForeverGold, GoldCap.gg</dd></div></dl>
+<p class="note">I only found a short description of this addon. See CurseForge for more.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/goldstep" rel="noopener" data-goatcounter-click="addon-goldstep">Open on CurseForge</a><a href="https://www.reddit.com/r/wowaddons/comments/1y58vh6/" rel="noopener" data-goatcounter-click="reddit-goldstep">Reddit post</a></p></div></details></li>
+<li class="addon" id="addon-auctionator" data-jobs="sell price" data-dl="231764165" data-old="1" data-up="2026-12-25" data-alone="1" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Auctionator</h3><p class="text">The usual starting point: prices in tooltips, shopping lists, quick posting and undercut scans. Many addons here need it.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">231,764,165</span></div>
+<div><span class="small">Last release</span><span class="up">25 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auctionator"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auctionator</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Auction prices in tooltips</li><li>Shopping lists with many search filters</li><li>Warns before you post too low</li><li>Finds and cancels undercut auctions</li><li>Crafting costs and profits</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Buy and post, Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>auxForever, Mailworthy, Forever Auction Suite</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/auctionator" rel="noopener" data-goatcounter-click="addon-auctionator">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-tradeskill-master" data-jobs="sell craft" data-dl="66298201" data-old="1" data-up="2026-12-22" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>TradeSkillMaster</h3><p class="text">Groups and rules for buying, posting and crafting in bulk. Powerful, but takes time to set up.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">66,298,201</span></div>
+<div><span class="small">Last release</span><span class="up">22 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare TradeSkillMaster"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of TradeSkillMaster</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Groups and rules for the items you trade</li><li>Crafting queue sorted by profit</li><li>Shows how to get missing materials</li><li>Sales, expenses and incoming gold</li><li>Bulk mailing, vendoring and disenchanting</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Buy and post, Crafting</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>Auction Desk, auxForever, Mailworthy</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/tradeskill-master" rel="noopener" data-goatcounter-click="addon-tradeskill-master">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-auction-house-database" data-jobs="price" data-dl="817664" data-old="1" data-up="2026-12-06" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Auction House DataBase</h3><p class="text">Scans the auction house, draws a price graph for every item and warns you before you list something below vendor price.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">817,664</span></div>
+<div><span class="small">Last release</span><span class="up">6 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auction House DataBase"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auction House DataBase</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Price graph for up to 180 days</li><li>Separate prices for all three auction houses</li><li>Shares prices between your own accounts</li><li>Warns when a vendor would pay more</li><li>Shows when the next full scan is possible</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">Not stated by the author</dd></div><div><dt>Similar addons</dt><dd>AHledger, Goldwright, ForeverTrading</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/auction-house-database" rel="noopener" data-goatcounter-click="addon-auction-house-database">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-lootappraiser-reloaded" data-jobs="farm" data-dl="814507" data-old="1" data-up="2026-11-13" data-alone="0" data-fresh="0" data-open="0">
+<div class="row"><div><h3>LootAppraiser Reloaded</h3><p class="text">Values what you loot while farming, using the price source you choose.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">814,507</span></div>
+<div><span class="small">Last release</span><span class="up">13 Nov 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare LootAppraiser Reloaded"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of LootAppraiser Reloaded</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Values your loot as you pick it up</li><li>Total loot value for potential gold per hour</li><li>Filters loot by item quality</li><li>Sound alert for valuable items</li><li>Optional auto-sell and auto-repair</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator, Oribos Exchange or TSM for prices</dd></div><div><dt>Similar addons</dt><dd>GoldScout, Yield, HIVE Farm</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/lootappraiser-reloaded" rel="noopener" data-goatcounter-click="addon-lootappraiser-reloaded">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-auctionator-price-history-trends" data-jobs="price" data-dl="88385" data-old="1" data-up="2026-12-23" data-alone="0" data-fresh="1" data-open="0">
+<div class="row"><div><h3>Auctionator: Price History &amp; Trends</h3><p class="text">Adds price history, trend and volume to item tooltips.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">88,385</span></div>
+<div><span class="small">Last release</span><span class="up">23 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Auctionator: Price History &amp; Trends"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Auctionator: Price History &amp; Trends</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>Shows whether a price is rising, falling or stable</li><li>Small price chart in the tooltip</li><li>Number of items listed per scan day</li><li>Warns about items with low supply</li><li>Adjustable trend period</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Item prices</dd></div><div><dt>Other addons</dt><dd class="needs">Needs Auctionator</dd></div><div><dt>Similar addons</dt><dd>AHledger, Goldwright, ForeverTrading</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/auctionator-price-history-trends" rel="noopener" data-goatcounter-click="addon-auctionator-price-history-trends">Open on CurseForge</a></p></div></details></li>
+<li class="addon" id="addon-per-hour" data-jobs="farm" data-dl="75652" data-old="1" data-up="2026-12-06" data-alone="1" data-fresh="0" data-open="0">
+<div class="row"><div><h3>Per Hour</h3><p class="text">Tracks XP, honor, reputation and gold per hour, and saves sessions so you can compare them.</p></div>
+<div class="num"><span class="small">Downloads</span><span class="dl">75,652</span></div>
+<div><span class="small">Last release</span><span class="up">6 Dec 2026</span></div>
+<label class="add js"><input type="checkbox" aria-label="Compare Per Hour"><span>Add</span></label></div>
+<details name="addon"><summary><span class="show">Show 5 features</span><span class="hide">Hide features</span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 7 7l5.5-5.5"/></svg><span class="sr"> of Per Hour</span></summary>
+<div class="panel"><h4>Features</h4><ul class="features"><li>XP, honor, reputation and gold per hour</li><li>Time to next level or reputation standing</li><li>Income and expenses for each session</li><li>Saves and compares sessions across characters</li><li>Three layouts with adjustable metrics</li></ul>
+<dl><div><dt>Good for</dt><dd class="uses">Gold per hour</dd></div><div><dt>Other addons</dt><dd class="needs">None needed</dd></div><div><dt>Similar addons</dt><dd>GoldScout, Yield, HIVE Farm</dd></div></dl>
+<p class="note">Downloads include other WoW versions.</p><p class="links"><a href="https://www.curseforge.com/wow/addons/per-hour" rel="noopener" data-goatcounter-click="addon-per-hour">Open on CurseForge</a></p></div></details></li>
+</ul></div>
+<div class="actions js"><button type="button" class="btn main" id="more" hidden></button><button type="button" class="btn" id="clear" hidden>Clear filters</button></div>
+<div class="bar js" id="bar" hidden><span id="bartext" role="status"></span><button type="button" class="btn" id="compare">Compare now</button></div>
+</div>
+<div id="compareview" hidden>
+<div class="between"><h2 id="comparetitle" tabindex="-1">Compare addons</h2><button type="button" class="btn" id="back">Back to the list</button></div>
+<div class="box scroll"><table id="table"></table></div>
+</div>
+<section class="prices"><h2>Price websites</h2><ul class="sites"><li><a href="https://wowfah.com/" rel="noopener" data-goatcounter-click="site-wowfah">wowfah</a><p>Hourly prices, price history and sales for all Forever auction houses.</p></li><li><a href="https://ahledger.com/" rel="noopener" data-goatcounter-click="site-AHledger">AHledger</a><p>Price history, how fast items sell and current deals, from player scans.</p></li><li><a href="https://wowforeverauction.com/" rel="noopener" data-goatcounter-click="site-WoW Forever Auction">WoW Forever Auction</a><p>Prices, crafting profit, profession leveling costs and writs.</p></li><li><a href="https://www.wowauctions.net/" rel="noopener" data-goatcounter-click="site-WoWAuctions">WoWAuctions</a><p>Prices, crafting profit and price alerts for Forever, Retail and Classic.</p></li><li><a href="https://foreveranvil.com/" rel="noopener" data-goatcounter-click="site-Forever Anvil">Forever Anvil</a><p>Leveling costs at today&#x27;s prices, crafting profit and gear upgrades.</p></li><li><a href="https://auctionflip.info/" rel="noopener" data-goatcounter-click="site-AuctionFlip">AuctionFlip</a><p>Prices, trends and flips for EU and US, updated hourly.</p></li><li><a href="https://forevergold.dad/" rel="noopener" data-goatcounter-click="site-Forever Gold">Forever Gold</a><p>Mob camps, gathering zones and crafts ranked by gold per hour.</p></li><li><a href="https://warcraftmaps.com/auction-house" rel="noopener" data-goatcounter-click="site-WarcraftMaps">WarcraftMaps</a><p>Every item&#x27;s price across the auction houses.</p></li><li><a href="https://outof.games/realms/forever/auctions/" rel="noopener" data-goatcounter-click="site-Out of Games">Out of Games</a><p>Prices, price movers and an overview of each market.</p></li></ul></section>
+</main>
+</div>
+<footer><div class="wrap">
+<div><h2>Is an addon missing?</h2><p><a href="https://github.com/zloy88/wow-forever-gold-addons/issues/new?template=suggest-addon.yml" data-goatcounter-click="suggest">Suggest an addon on GitHub</a>. You need a free GitHub account. Developers are welcome to suggest their own.</p></div>
+<div><h2>About the data</h2><p>Downloads and release dates were checked on 27 Dec 2026. Descriptions and features are based on what each author says, not on testing, unless an entry says otherwise. Addons older than Forever come last when sorted by downloads.</p></div>
+<div><h2>About this page</h2><p>I trade in WoW: Forever myself and use my own private auction tool, which is not on this list. Nobody pays to be listed. Not affiliated with Blizzard Entertainment or CurseForge.</p></div>
+</div></footer>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)},all=function(q,el){return [].slice.call((el||document).querySelectorAll(q))};
+var list=$('list'),rows=all('.addon'),btns=all('[data-job]'),only=all('[data-only]'),q=$('q'),sort=$('sort');
+var LIMIT=12,MAX=3,job='',showAll=false,picked=[];
+function name(r){return r.querySelector('h3').textContent}
+function part(r,c){var el=r.querySelector(c);return el?el.textContent:''}
+rows.forEach(function(r){
+  r.words=(['h3','.text','.features','.uses','.needs'].map(function(c){return part(r,c)}).join(' ')).toLowerCase();
+  var h=r.querySelector('h3'),b=document.createElement('button'),d=r.querySelector('details');
+  b.type='button';b.textContent=h.textContent;b.setAttribute('aria-expanded','false');h.textContent='';h.appendChild(b);
+  b.onclick=function(){d.open=!d.open};
+  d.addEventListener('toggle',function(){b.setAttribute('aria-expanded',d.open);
+    if(d.open)rows.forEach(function(o){if(o!==r)o.querySelector('details').open=false})});
+  r.box=r.querySelector('.add input');r.box.checked=false;
+  r.box.onchange=function(){toggle(r)};
+});
+function draw(){
+  var words=q.value.toLowerCase().trim().split(/\s+/).filter(Boolean),hits=[];
+  rows.sort(function(a,b){
+    if(sort.value==='az')return name(a).localeCompare(name(b));
+    if(sort.value==='up')return b.dataset.up.localeCompare(a.dataset.up)||b.dataset.dl-a.dataset.dl;
+    return a.dataset.old-b.dataset.old||b.dataset.dl-a.dataset.dl;
+  }).forEach(function(r){
+    if((!job||r.dataset.jobs.split(' ').indexOf(job)>-1)&&only.every(function(o){return !o.checked||r.dataset[o.dataset.only]==='1'})&&words.every(function(w){return r.words.indexOf(w)>-1}))hits.push(r);
+    r.hidden=true;r.classList.remove('first');list.appendChild(r);
+  });
+  hits.forEach(function(r,i){r.hidden=!showAll&&i>=LIMIT;if(!i)r.classList.add('first')});
+  btns.forEach(function(b){var on=b.dataset.job===job;b.setAttribute('aria-pressed',on);if(on)$('heading').textContent=b.querySelector('span').textContent});
+  $('status').textContent=hits.length?hits.length+(hits.length===1?' addon':' addons'):'No addon matches these filters';
+  $('box').hidden=!hits.length;
+  $('more').hidden=showAll||hits.length<=LIMIT;$('more').textContent='Show all '+hits.length+' addons';
+  $('clear').hidden=!(job||q.value||only.some(function(o){return o.checked}));
+}
+function filter(){showAll=false;view(false);draw()}
+function pick(j){job=j;history.replaceState(null,'',j?'#'+j:location.pathname+location.search);filter()}
+function fromHash(){var h=location.hash.slice(1);job=btns.some(function(b){return b.dataset.job===h})?h:'';filter()}
+function toggle(r){
+  var i=picked.indexOf(r);if(i>-1)picked.splice(i,1);else if(picked.length<MAX)picked.push(r);
+  rows.forEach(function(o){var on=picked.indexOf(o)>-1;o.box.checked=on;o.box.disabled=!on&&picked.length>=MAX;o.box.nextElementSibling.textContent=on?'Added':'Add'});
+  $('bar').hidden=!picked.length;$('compare').hidden=picked.length<2;
+  $('bartext').textContent=picked.length===1?name(picked[0])+' added. Pick one or two more to compare.':picked.map(name).join(', ');
+}
+function el(tag,text,scope){var x=document.createElement(tag);if(text)x.textContent=text;if(scope)x.scope=scope;return x}
+function table(){
+  var t=$('table'),tr=el('tr');t.textContent='';var head=t.createTHead();
+  t.style.minWidth=4.875+picked.length*7.5+'rem';
+  tr.appendChild(el('th','Addon','col'));picked.forEach(function(r){tr.appendChild(el('th',name(r),'col'))});head.appendChild(tr);
+  var body=t.createTBody();
+  function line(label,fill){var row=el('tr');row.appendChild(el('th',label,'row'));picked.forEach(function(r){var td=el('td');fill(td,r);row.appendChild(td)});body.appendChild(row)}
+  function text(c){return function(td,r){td.textContent=part(r,c)}}
+  line('What it does',text('.text'));
+  line('Features',function(td,r){var f=r.querySelector('.features');if(f)td.appendChild(f.cloneNode(true))});
+  line('Good for',text('.uses'));line('Other addons',text('.needs'));line('Downloads',text('.dl'));line('Last release',text('.up'));
+  line('Download',function(td,r){
+    var a=r.querySelector('.links a').cloneNode(true),b=el('button','Remove');a.textContent='CurseForge';
+    b.type='button';b.className='remove';b.setAttribute('aria-label','Remove '+name(r));
+    b.onclick=function(){toggle(r);if(picked.length>1){table();$('comparetitle').focus()}else{view(false);q.focus({preventScroll:true})}};
+    td.appendChild(a);td.appendChild(b)});
+}
+function view(compare){$('compareview').hidden=!compare;$('listview').hidden=compare}
+btns.forEach(function(b){b.onclick=function(){pick(b.dataset.job)}});
+q.oninput=filter;sort.onchange=draw;only.forEach(function(o){o.onchange=filter});
+$('more').onclick=function(){showAll=true;draw();var r=rows.filter(function(r){return !r.hidden})[LIMIT];if(r)r.querySelector('h3 button').focus({preventScroll:true})};
+$('clear').onclick=function(){q.value='';only.forEach(function(o){o.checked=false});pick('');q.focus({preventScroll:true})};
+$('compare').onclick=function(){table();view(true);$('comparetitle').focus({preventScroll:true});$('compareview').scrollIntoView()};
+$('back').onclick=function(){view(false);$('compare').focus()};
+addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+
+</body>
+</html>

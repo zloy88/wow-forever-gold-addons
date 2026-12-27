@@ -1,0 +1,25 @@
+name: Suggest an addon
+description: Add a gold, auction house, crafting or farming addon for WoW Forever
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the addon
+      description: CurseForge, Wago or GitHub
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two sentences are enough.
+    validations:
+      required: true
+  - type: dropdown
+    id: author
+    attributes:
+      label: Did you make it?
+      options: ["Yes", "No"]
+    validations:
+      required: true
