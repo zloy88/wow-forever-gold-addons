@@ -2881,6 +2881,11 @@
       "name": "ahprice",
       "url": "https://www.ahprice.com/",
       "text": "Prices from player scans, crafting profit and disenchant values."
+    },
+    {
+      "name": "Midas Market",
+      "url": "https://midasmarket.app/",
+      "text": "Hourly prices, price history and current offers, with extra scans from Midas players."
     }
   ]
 }
