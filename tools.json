@@ -2799,6 +2799,36 @@
         "Mails spare gold to a chosen character"
       ],
       "features_partial": false
+    },
+    {
+      "slug": "midas",
+      "name": "Midas",
+      "jobs": [
+        "price",
+        "flip",
+        "sell",
+        "track"
+      ],
+      "text": "Scans the auction house itself, keeps the full price history and ranks what to buy and sell.",
+      "standalone": true,
+      "needs": null,
+      "downloads": 57590,
+      "downloads_approx": false,
+      "updated": "2026-12-23",
+      "all_versions": true,
+      "before_forever": true,
+      "tested": false,
+      "verdict": "",
+      "features": [
+        "Best buys and sells of the day, ranked",
+        "Price charts with your full scan history",
+        "Price alerts for items you watch",
+        "Lists the items in your bags with the best sale first",
+        "Profit and loss from your auction mail",
+        "Net worth across all your characters",
+        "Shares scans with guild and group members, which you can turn off"
+      ],
+      "features_partial": false
     }
   ],
   "websites": [
