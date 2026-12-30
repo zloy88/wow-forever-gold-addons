@@ -2839,7 +2839,7 @@
         "price",
         "track"
       ],
-      "text": "Guides you through leveling a profession and crafting for profit, from buying materials to selling.",
+      "text": "Guides you from leveling a profession to buying materials, crafting, selling and tracking your profit.",
       "standalone": true,
       "needs": null,
       "downloads": 206,
@@ -2856,7 +2856,10 @@
         "Price history for 24 EU and US markets included",
         "Several crafting batches at once",
         "Directions to trainers, vendors and mailboxes",
-        "Tracks costs, sales and actual profit"
+        "Tracks costs, sales and actual profit",
+        "Step-by-step panel that shows what to do next",
+        "Selling advice from current and past prices",
+        "Break-even price and return on each craft"
       ],
       "features_partial": false
     }
