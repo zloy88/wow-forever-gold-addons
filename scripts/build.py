@@ -5,7 +5,8 @@ import datetime, html, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = json.loads((ROOT / "tools.json").read_text())
 e = lambda s: html.escape(str(s), quote=True)
-JOBS = dict(flip="Flipping", craft="Crafting", farm="Gold per hour", price="Item prices", sell="Buy and post",
+JOBS = dict(flip="Flipping", craft="Crafting", level="Profession leveling",
+            farm="Gold per hour", price="Item prices", sell="Buy and post",
             track="Gold tracking", writs="Crates and writs", gear="Gear upgrades")
 checked = datetime.date.fromisoformat(D["checked"])
 week_ago = (checked - datetime.timedelta(days=7)).isoformat()

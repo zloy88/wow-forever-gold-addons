@@ -88,6 +88,7 @@
       "slug": "mastercrafter-forever",
       "name": "MasterCrafter Forever",
       "jobs": [
+        "level",
         "craft",
         "writs",
         "track"
@@ -144,7 +145,8 @@
       "jobs": [
         "flip",
         "craft",
-        "farm"
+        "farm",
+        "level"
       ],
       "text": "Finds flips between your faction's auction house and Blackwater, and covers sniping, crafting and disenchanting. An optional desktop app adds hourly prices.",
       "standalone": true,
@@ -163,7 +165,8 @@
         "Disenchant deals with chances and risk",
         "Gear planner and upgrade finder",
         "Farm tracker with a gold goal",
-        "Hourly prices with the optional desktop app"
+        "Hourly prices with the optional desktop app",
+        "Profession leveling at today's prices"
       ],
       "features_partial": false
     },
@@ -387,7 +390,8 @@
       "slug": "craftonomics",
       "name": "Craftonomics",
       "jobs": [
-        "craft"
+        "craft",
+        "level"
       ],
       "text": "Shows profit or loss for every craft next to your profession window, including break-even price and sale rate.",
       "standalone": true,
@@ -416,7 +420,8 @@
       "jobs": [
         "flip",
         "craft",
-        "track"
+        "track",
+        "level"
       ],
       "text": "Lists snipes, vendor flips, disenchants and profitable crafts in its own auction house tab, and tracks your profit.",
       "standalone": true,
@@ -705,7 +710,8 @@
       "slug": "profitcrafterforever",
       "name": "ProfitCrafter Forever",
       "jobs": [
-        "craft"
+        "craft",
+        "level"
       ],
       "text": "Builds a crafting plan from your recipes, your gold and current prices, then walks you through it.",
       "standalone": false,
@@ -731,7 +737,8 @@
       "slug": "foreverprofit",
       "name": "ForeverProfit",
       "jobs": [
-        "craft"
+        "craft",
+        "level"
       ],
       "text": "Sorts your recipes by profit, with a shopping list, craft queue and leveling mode.",
       "standalone": false,
@@ -809,7 +816,8 @@
       "jobs": [
         "flip",
         "craft",
-        "price"
+        "price",
+        "level"
       ],
       "text": "A sniper, flips, a profession leveling plan, craft profit and a price heatmap by day and hour.",
       "standalone": false,
@@ -1401,6 +1409,7 @@
       "slug": "mastercraft",
       "name": "Mastercraft Forever",
       "jobs": [
+        "level",
         "craft"
       ],
       "text": "Guides every profession from 1 to 300 and shows the cheapest skill-ups at your own prices.",
@@ -1477,6 +1486,7 @@
       "slug": "profplanner",
       "name": "Profession Planner",
       "jobs": [
+        "level",
         "craft"
       ],
       "text": "Plans the cheapest way to level a profession, counting what you and your alts already own.",
@@ -1713,7 +1723,8 @@
         "craft",
         "writs",
         "track",
-        "sell"
+        "sell",
+        "level"
       ],
       "text": "Ranks recipes by profit and keeps one craft queue for all your characters.",
       "standalone": false,
@@ -1731,7 +1742,8 @@
         "Shopping list that skips what you own",
         "Shows where to farm materials",
         "Cheapest writs and Waylaid Crates",
-        "Real profit from your sales"
+        "Real profit from your sales",
+        "Skill-up mode with the cheapest recipes per skill point"
       ],
       "features_partial": false
     },
@@ -1742,7 +1754,8 @@
         "flip",
         "craft",
         "farm",
-        "price"
+        "price",
+        "level"
       ],
       "text": "Combines auction deals, crafting lists, profession leveling and gathering in one addon.",
       "standalone": true,
@@ -2101,6 +2114,7 @@
       "slug": "craftpath-forever",
       "name": "CraftPath Forever",
       "jobs": [
+        "level",
         "craft"
       ],
       "text": "Plans the cheapest recipes from your skill to the one you want.",
@@ -2150,7 +2164,8 @@
       "slug": "farmatlas",
       "name": "FarmAtlas",
       "jobs": [
-        "farm"
+        "farm",
+        "level"
       ],
       "text": "Shows where to farm meat, leather, fish, herbs and ore on your map.",
       "standalone": false,
@@ -2167,7 +2182,8 @@
         "Marks spots on the map",
         "Shows which recipes use an ingredient",
         "Counts what you and your alts own",
-        "Farming routes and profession guides"
+        "Farming routes and profession guides",
+        "Plans the cheapest way to raise a profession"
       ],
       "features_partial": false
     },
@@ -2179,7 +2195,8 @@
         "flip",
         "craft",
         "sell",
-        "writs"
+        "writs",
+        "level"
       ],
       "text": "Adds prices from foreveranvil.com to tooltips, the auction house and your recipes.",
       "standalone": true,
@@ -2197,7 +2214,8 @@
         "Finds disenchant and vendor deals",
         "Best way to sell each bag item",
         "Cheapest bundle for each Waylaid Crate",
-        "Shows gear upgrades"
+        "Shows gear upgrades",
+        "Marks the cheapest recipe for a skill point"
       ],
       "features_partial": false
     },
@@ -2205,6 +2223,7 @@
       "slug": "autoprofession",
       "name": "AutoProfession",
       "jobs": [
+        "level",
         "craft",
         "farm"
       ],
@@ -2314,7 +2333,8 @@
       "jobs": [
         "craft",
         "sell",
-        "flip"
+        "flip",
+        "level"
       ],
       "text": "Works out the profit of each recipe and helps you shop, craft and post.",
       "standalone": true,
@@ -2545,6 +2565,7 @@
       "slug": "crafters-journal",
       "name": "Crafter's Journal",
       "jobs": [
+        "level",
         "craft"
       ],
       "text": "Plans the cheapest way to level each profession and shows what pays to craft today.",
@@ -2837,7 +2858,8 @@
         "craft",
         "sell",
         "price",
-        "track"
+        "track",
+        "level"
       ],
       "text": "Guides you from leveling a profession to buying materials, crafting, selling and tracking your profit.",
       "standalone": true,
